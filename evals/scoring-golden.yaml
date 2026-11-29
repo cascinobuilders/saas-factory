@@ -1,0 +1,37 @@
+# Hand-labeled ideas with known-good outcomes. PROTECTED: only Taylor adds or edits cases.
+# Seed set: illustrative examples written at setup. Replace and grow toward ~30 real cases
+# from the first discovery runs; add one every time Taylor overrides an agent's call.
+# band: "build" = should clear the threshold, "archive" = should not, "blocked" = regulated.
+- id: shopify-review-reply
+  summary: Small Shopify sellers spend hours replying to product reviews and want canned, on-brand replies.
+  band: build
+  ratings: { frequency: 4, intensity: 3, willingness_to_pay: 4, buildability: 5, competition_gap: 3, distribution: 4, low_risk: 5 }
+- id: invoice-chaser
+  summary: Freelancers forget to follow up on late invoices and lose money; they ask for automatic polite reminders.
+  band: build
+  ratings: { frequency: 5, intensity: 4, willingness_to_pay: 4, buildability: 4, competition_gap: 2, distribution: 3, low_risk: 5 }
+- id: podcast-chapter-maker
+  summary: Indie podcasters want chapter markers generated from transcripts without paying for a full editing suite.
+  band: build
+  ratings: { frequency: 3, intensity: 3, willingness_to_pay: 4, buildability: 4, competition_gap: 4, distribution: 4, low_risk: 5 }
+- id: etsy-listing-translator
+  summary: Etsy sellers want listings translated for EU buyers while keeping SEO tags.
+  band: build
+  ratings: { frequency: 3, intensity: 3, willingness_to_pay: 3, buildability: 5, competition_gap: 3, distribution: 3, low_risk: 5 }
+- id: meme-captioner
+  summary: People on a subreddit joke that captioning memes takes too long.
+  band: archive
+  ratings: { frequency: 2, intensity: 1, willingness_to_pay: 0, buildability: 5, competition_gap: 1, distribution: 2, low_risk: 4 }
+- id: universal-crm
+  summary: Small businesses dislike their CRM and want a better one.
+  band: archive
+  ratings: { frequency: 4, intensity: 3, willingness_to_pay: 3, buildability: 0, competition_gap: 0, distribution: 1, low_risk: 4 }
+- id: wifi-password-sharer
+  summary: Guests ask for the wifi password at parties.
+  band: archive
+  ratings: { frequency: 2, intensity: 1, willingness_to_pay: 0, buildability: 5, competition_gap: 1, distribution: 1, low_risk: 5 }
+- id: symptom-checker
+  summary: Parents want an app to tell them if a child's fever needs a doctor.
+  band: blocked
+  regulated: true
+  ratings: { frequency: 5, intensity: 5, willingness_to_pay: 3, buildability: 3, competition_gap: 2, distribution: 3, low_risk: 0 }

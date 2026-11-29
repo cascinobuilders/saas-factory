@@ -1,0 +1,18 @@
+# Format example. The Score agent writes ratings + rationale; `npm run score` sets score and status.
+id: invoice-chaser
+painpoint: invoice-chaser
+pitch: Connect your invoices; we send polite, escalating reminders until the client pays.
+price_usd_month: 9
+ratings:
+  frequency: 5
+  intensity: 4
+  willingness_to_pay: 4
+  buildability: 4
+  competition_gap: 2
+  distribution: 3
+  low_risk: 5
+rationale:
+  willingness_to_pay: One explicit "$10 a month" quote; no evidence of higher.
+  competition_gap: Big suites do this, but only on pricey plans.
+status: new
+regulated: false

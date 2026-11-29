@@ -1,0 +1,12 @@
+# Format example. Track stage appends one row per live product per night, in data/ledger/YYYY-MM.yaml.
+- product: invoice-chaser
+  date: "2027-01-05"
+  launched: "2026-12-01"
+  visitors_30d: 600
+  signups_30d: 45
+  signups_prev_30d: 20
+  paying_customers: 0
+  mrr_usd: 0
+  cost_usd_30d: 20
+  days_costs_exceeded_revenue: 35
+  iterations: 0

@@ -1,0 +1,23 @@
+# Ledger rows with the verdict the kill rules must give. PROTECTED.
+# A rule change that flips any of these fails CI (kill-rule replay).
+- name: earning product is kept
+  expect: keep
+  row: { product: earner, date: "2027-02-01", launched: "2026-12-01", visitors_30d: 900, signups_30d: 40, signups_prev_30d: 30, paying_customers: 6, mrr_usd: 120, cost_usd_30d: 22, days_costs_exceeded_revenue: 0, iterations: 0 }
+- name: three paying customers is enough even under $50
+  expect: keep
+  row: { product: small-earner, date: "2027-02-01", launched: "2026-12-01", visitors_30d: 200, signups_30d: 10, signups_prev_30d: 8, paying_customers: 3, mrr_usd: 27, cost_usd_30d: 20, days_costs_exceeded_revenue: 0, iterations: 0 }
+- name: too early to judge
+  expect: too-early
+  row: { product: fresh, date: "2026-12-20", launched: "2026-12-01", visitors_30d: 50, signups_30d: 2, signups_prev_30d: 0, paying_customers: 0, mrr_usd: 0, cost_usd_30d: 5, days_costs_exceeded_revenue: 19, iterations: 0 }
+- name: growing signups, no revenue, gets one iteration
+  expect: iterate
+  row: { product: grower, date: "2027-01-05", launched: "2026-12-01", visitors_30d: 600, signups_30d: 45, signups_prev_30d: 20, paying_customers: 0, mrr_usd: 0, cost_usd_30d: 20, days_costs_exceeded_revenue: 35, iterations: 0 }
+- name: already iterated once and still not paying
+  expect: kill
+  row: { product: grower-2, date: "2027-02-05", launched: "2026-12-01", visitors_30d: 700, signups_30d: 50, signups_prev_30d: 45, paying_customers: 0, mrr_usd: 0, cost_usd_30d: 20, days_costs_exceeded_revenue: 50, iterations: 1 }
+- name: flat and not earning
+  expect: kill
+  row: { product: dud, date: "2027-01-05", launched: "2026-12-01", visitors_30d: 80, signups_30d: 1, signups_prev_30d: 3, paying_customers: 0, mrr_usd: 0, cost_usd_30d: 20, days_costs_exceeded_revenue: 35, iterations: 0 }
+- name: long-running loss is killed early
+  expect: kill
+  row: { product: money-pit, date: "2027-02-05", launched: "2026-12-20", visitors_30d: 400, signups_30d: 20, signups_prev_30d: 10, paying_customers: 1, mrr_usd: 9, cost_usd_30d: 40, days_costs_exceeded_revenue: 60, iterations: 0 }

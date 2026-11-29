@@ -1,0 +1,23 @@
+# Factory-wide settings. PROTECTED: agents may not edit this file.
+budget:
+  monthly_usd_cap: 100          # AI + hosting + API spend across the whole factory
+  per_product_monthly_usd_cap: 25
+scoring:
+  build_threshold: 60           # ideas below this are archived
+  top_n_briefs: 5
+  auto_approve_above: null      # e.g. 80 once the scoring eval is stable; null = Taylor approves every build
+kill_rules:
+  review_after_days: 30
+  keep_min_mrr_usd: 50
+  keep_min_paying_customers: 3
+  max_iterations: 1
+  loss_window_days: 60          # costs > revenue this long => kill
+gates:                          # true = waits for Taylor
+  approve_build: true
+  approve_launch: true
+  approve_public_post: true
+  approve_kill_with_customers: true
+  approve_spend: true
+limits:
+  max_products_in_build: 2
+  max_live_products: 10

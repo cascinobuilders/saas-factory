@@ -1,0 +1,25 @@
+# Format example (files starting with _ are ignored by the pipeline but still validated).
+id: invoice-chaser
+title: Freelancers lose money chasing late invoices
+who: Solo freelancers and two-person agencies
+problem: Clients pay late, and following up feels awkward, so freelancers delay reminders and cash flow suffers.
+sources:
+  - url: https://example.com/thread-1
+    quote: "I have $4k outstanding and I hate sending the 'just checking in' email."
+    site: reddit.com/r/freelance
+    found: "2026-11-29"
+  - url: https://example.com/thread-2
+    quote: "Is there something that nags clients for me so I don't have to?"
+    site: reddit.com/r/smallbusiness
+    found: "2026-11-29"
+  - url: https://example.com/review-3
+    quote: "Our invoicing tool has no automatic follow-ups unless you pay for the top tier."
+    site: g2.com
+    found: "2026-11-29"
+willingness_to_pay:
+  - "I'd pay $10 a month to never write that email again."
+existing_solutions:
+  - Full accounting suites with follow-ups locked behind expensive tiers
+first_seen: "2026-11-29"
+last_seen: "2026-11-29"
+mentions: 3
