@@ -1,0 +1,27 @@
+id: shopify-review-app-usage-pricing
+title: Shopify product-review apps spike in price as a store grows
+who: Growing Shopify stores using product-review apps such as Loox or Judge.me
+problem: Review apps charge by usage or order volume and change plans with little warning, so scaling stores get surprise bills of hundreds a month, and basic fixes sit behind paid plans.
+sources:
+  - url: https://apps.shopify.com/loox/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "AS SOON AS YOU SCALE THEY WILL CHARGE YOU 500-1000€ per month."
+    site: apps.shopify.com (Loox)
+    found: "2026-11-29"
+  - url: https://apps.shopify.com/loox/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Instead, I was suddenly charged an additional $500 in usage fees."
+    site: apps.shopify.com (Loox)
+    found: "2026-11-29"
+  - url: https://apps.shopify.com/loox/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "sneaky changes to their policy and plan names"
+    site: apps.shopify.com (Loox)
+    found: "2026-11-29"
+  - url: https://apps.shopify.com/judgeme/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "you need the paid plan to prevent an issue which is unavoidable if your store name begins with 'The'"
+    site: apps.shopify.com (Judge.me)
+    found: "2026-11-29"
+willingness_to_pay: []
+existing_solutions:
+  - Loox, Judge.me and many other review apps (crowded)
+first_seen: "2026-11-29"
+last_seen: "2026-11-29"
+mentions: 4

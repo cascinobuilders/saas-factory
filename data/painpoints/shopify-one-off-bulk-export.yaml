@@ -1,0 +1,29 @@
+id: shopify-one-off-bulk-export
+title: Shopify stores forced onto monthly plans for a one-off bulk export
+who: Small Shopify stores that occasionally need to bulk export or import products or orders
+problem: The popular bulk export/import app's free tier covers only a few items, so a single export means a $20 to $100 monthly plan with surprise upgrades and limited refunds. Merchants want to pay once for the one job.
+sources:
+  - url: https://apps.shopify.com/excel-export-import/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Don't bother with the free version to trial, they limit the use to nothing more than a few listings"
+    site: apps.shopify.com (Matrixify)
+    found: "2026-11-29"
+  - url: https://apps.shopify.com/excel-export-import/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "prompted me to upgrade again to a plan costing approximately $100."
+    site: apps.shopify.com (Matrixify)
+    found: "2026-11-29"
+  - url: https://apps.shopify.com/excel-export-import/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "their refund policy limits the amount to the last bill."
+    site: apps.shopify.com (Matrixify)
+    found: "2026-11-29"
+  - url: https://apps.shopify.com/excel-export-import/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "The free version is completely useless. This app charges you 30usd to make an export."
+    site: apps.shopify.com (Matrixify)
+    found: "2026-11-29"
+willingness_to_pay:
+  - "Despite this, I was charged $20 per month."
+existing_solutions:
+  - Matrixify (monthly plans)
+  - Shopify's built-in CSV export (not mentioned by reviewers)
+first_seen: "2026-11-29"
+last_seen: "2026-11-29"
+mentions: 4

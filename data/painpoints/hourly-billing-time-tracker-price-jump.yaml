@@ -1,0 +1,29 @@
+id: hourly-billing-time-tracker-price-jump
+title: Freelancers stranded by a big price jump in their time-tracking and invoicing tool
+who: Freelancers, consultants and small agencies that bill by the hour
+problem: Harvest, a long-time default for time tracking plus invoicing, raised prices sharply in November 2026, and replacements are priced per seat. Users are hand-rolling invoicing scripts or splitting time tracking and invoicing across tools.
+sources:
+  - url: https://news.ycombinator.com/item?id=50424420
+    quote: "A while ago the invoicing app I used (Harvest) jacked up their price about 10x"
+    site: news.ycombinator.com
+    found: "2026-11-29"
+  - url: https://news.ycombinator.com/item?id=50421169
+    quote: "time tracking, payroll and invoicing software is ridiculously overpriced"
+    site: news.ycombinator.com
+    found: "2026-11-29"
+  - url: https://news.ycombinator.com/item?id=50441949
+    quote: "Moving off Harvest after the price jump is a story a lot of freelancers will relate to."
+    site: news.ycombinator.com
+    found: "2026-11-29"
+  - url: https://news.ycombinator.com/item?id=50422470
+    quote: "In the end I opted to roll my own invoicing solution and keep Harvest for time tracking"
+    site: news.ycombinator.com
+    found: "2026-11-29"
+willingness_to_pay:
+  - "Flat rate pricing not seat based!"
+existing_solutions:
+  - Harvest, QuickBooks, billable.to, Kimai, InvoicePlane
+  - Several new Show HN Harvest alternatives (crowded but fresh demand)
+first_seen: "2026-11-29"
+last_seen: "2026-11-29"
+mentions: 4
