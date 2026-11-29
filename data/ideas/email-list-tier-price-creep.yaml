@@ -1,0 +1,27 @@
+id: email-list-tier-price-creep
+painpoint: email-list-tier-price-creep
+pitch: Watches your Kit, Mailchimp or Klaviyo list, warns before you cross a
+  pricing tier, and prunes inactive contacts so you stay under it.
+price_usd_month: 12
+ratings:
+  frequency: 4
+  intensity: 4
+  willingness_to_pay: 3
+  buildability: 3
+  competition_gap: 3
+  distribution: 3
+  low_risk: 3
+rationale:
+  frequency: Five quotes across three providers on Capterra, Shopify and Trustpilot.
+  intensity: Surprise charges reported up to $900, and plans are hard to downgrade.
+  willingness_to_pay: Money lost is large, but no one asked for a paid tool; WTP
+    for a pruner is inferred.
+  buildability: Three provider APIs with different billing rules; pruning does not
+    fix providers that keep the higher price.
+  competition_gap: Evidence names only manual pruning or switching providers as options.
+  distribution: No single marketplace; Shopify App Store only covers the Klaviyo slice.
+  low_risk: Deleting a customer's contacts by mistake is costly, and the tool
+    handles subscriber emails.
+status: proposed
+regulated: false
+score: 67

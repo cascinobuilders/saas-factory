@@ -1,0 +1,25 @@
+id: shopify-review-app-usage-pricing
+painpoint: shopify-review-app-usage-pricing
+pitch: A flat-price Shopify product-review app with no usage fees, plus
+  one-click import from Loox and Judge.me.
+price_usd_month: 19
+ratings:
+  frequency: 3
+  intensity: 4
+  willingness_to_pay: 3
+  buildability: 3
+  competition_gap: 1
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Four recent low-star reviews across two apps.
+  intensity: Surprise usage fees of $500 and plans of 500 to 1000 euros a month.
+  willingness_to_pay: Stores already pay review apps; no explicit flat price named.
+  buildability: Storefront widgets, review-request emails, imports and moderation
+    are a sizeable build.
+  competition_gap: Very crowded category with many review apps already.
+  distribution: Shopify App Store search reaches merchants directly.
+  low_risk: Stores shoppers' names and review text; moderate data handling.
+status: proposed
+regulated: false
+score: 62

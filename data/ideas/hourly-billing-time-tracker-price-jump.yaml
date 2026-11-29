@@ -1,0 +1,26 @@
+id: hourly-billing-time-tracker-price-jump
+painpoint: hourly-billing-time-tracker-price-jump
+pitch: Flat-price time tracking plus invoicing for solo freelancers leaving
+  Harvest, with a one-click Harvest import.
+price_usd_month: 8
+ratings:
+  frequency: 4
+  intensity: 3
+  willingness_to_pay: 3
+  buildability: 4
+  competition_gap: 1
+  distribution: 3
+  low_risk: 4
+rationale:
+  frequency: Four HN comments in a fresh thread about a price jump; many
+    freelancers bill hourly.
+  intensity: Annoying but workable; people split tools or roll their own scripts.
+  willingness_to_pay: They paid Harvest before and ask for flat pricing, but no price named.
+  buildability: Timer, projects and PDF invoices are standard; Harvest import is a nice hook.
+  competition_gap: Crowded; several Show HN Harvest alternatives launched in the same week.
+  distribution: HN and "Harvest alternative" search, but competitors are chasing
+    the same traffic.
+  low_risk: Invoices hold client names and amounts, otherwise low risk; not tax advice.
+status: proposed
+regulated: false
+score: 64
