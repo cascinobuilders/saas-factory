@@ -1,0 +1,28 @@
+id: shopify-one-off-bulk-export
+painpoint: shopify-one-off-bulk-export
+pitch: A Shopify app that does one bulk product or order export/import for a
+  flat one-time fee, no monthly plan.
+price_usd_month: 15
+ratings:
+  frequency: 3
+  intensity: 4
+  willingness_to_pay: 4
+  buildability: 4
+  competition_gap: 2
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Four recent 1-2 star reviews, all on a single app; occasional need by nature.
+  intensity: Surprise upgrades to about $100 and refunds limited to the last bill.
+  willingness_to_pay: Merchants already paid $20 to $30 for a single export; they
+    want to pay once, not avoid paying.
+  buildability: Shopify Admin bulk APIs cover export/import; app review and
+    billing API add some work.
+  competition_gap: Shopify's own CSV export and other export apps exist; the gap
+    is one-time pricing.
+  distribution: Shopify App Store search puts us next to the app merchants are
+    complaining about.
+  low_risk: Writes to merchants' catalogues on import, so a bug could damage store data.
+status: proposed
+regulated: false
+score: 72

@@ -1,0 +1,24 @@
+id: scheduling-free-plan-one-event-type
+painpoint: scheduling-free-plan-one-event-type
+pitch: A cheap scheduling page with unlimited meeting types and no-show tracking
+  for solo consultants.
+price_usd_month: 5
+ratings:
+  frequency: 3
+  intensity: 2
+  willingness_to_pay: 2
+  buildability: 4
+  competition_gap: 1
+  distribution: 2
+  low_risk: 5
+rationale:
+  frequency: Four Capterra quotes on one product.
+  intensity: Mild; users mostly just pay for the plan.
+  willingness_to_pay: Only "a bit steep for a small team"; no price named.
+  buildability: Calendar sync and booking pages are well-trodden.
+  competition_gap: Cal.com and many free or cheap schedulers already offer this.
+  distribution: No clear channel; "Calendly alternative" search is saturated.
+  low_risk: Low risk; only names and meeting times.
+status: archived
+regulated: false
+score: 51

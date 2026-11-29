@@ -1,0 +1,30 @@
+id: form-builder-response-cap
+painpoint: form-builder-response-cap
+pitch: Pay-per-event forms with no response cap, redirects and email alerts
+  included, for groups that run a form or two a year.
+price_usd_month: 9
+ratings:
+  frequency: 4
+  intensity: 4
+  willingness_to_pay: 4
+  buildability: 5
+  competition_gap: 1
+  distribution: 3
+  low_risk: 4
+rationale:
+  frequency: Five quotes across Typeform and Jotform reviews on two sites;
+    occasional-use groups are common.
+  intensity: Surveys close mid-send and respondents get locked out, which is
+    visible and embarrassing.
+  willingness_to_pay: One reviewer already paid $43 to reopen a survey; the
+    complaint is price shape, not paying at all.
+  buildability: Forms, redirects and email alerts are a small, well-understood build.
+  competition_gap: Google Forms and Tally cover much of this for free, so the gap
+    is pricing model and polish only.
+  distribution: Associations and event organisers are reachable via SEO on
+    "Typeform alternative one event", no built-in channel.
+  low_risk: Collects respondents' answers, so needs care with personal data, but
+    nothing regulated.
+status: proposed
+regulated: false
+score: 75

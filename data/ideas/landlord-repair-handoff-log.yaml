@@ -1,0 +1,26 @@
+id: landlord-repair-handoff-log
+painpoint: landlord-repair-handoff-log
+pitch: A shared repair log for small landlords where tenant, vendor and owner
+  see each job's status and proof of completion.
+price_usd_month: 10
+ratings:
+  frequency: 3
+  intensity: 3
+  willingness_to_pay: 1
+  buildability: 4
+  competition_gap: 2
+  distribution: 2
+  low_risk: 4
+rationale:
+  frequency: Four forum threads, but BiggerPockets is vendor-heavy so the count is soft.
+  intensity: A recurring headache rather than a costly failure.
+  willingness_to_pay: No willingness-to-pay quotes at all.
+  buildability: A request log with statuses, links for tenants and vendors, and
+    reminders is simple.
+  competition_gap: Spreadsheets, PM suites and several founder-pitched tools in
+    the same threads.
+  distribution: Landlords are scattered; the main forum is already full of vendor pitches.
+  low_risk: Holds tenant contact details, otherwise low risk.
+status: archived
+regulated: false
+score: 50

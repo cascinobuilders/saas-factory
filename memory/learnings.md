@@ -9,6 +9,7 @@ Format: `- YYYY-MM-DD [stage] lesson`. Merge or prune old lines to stay under 20
 - 2026-11-29 [discover] WebFetch paraphrases and caps quotes at ~125 chars; re-fetch to confirm every quote before committing (one HN pair came back identical for two commenters). BiggerPockets is vendor-heavy, so treat its mention counts as soft.
 
 ## Score
+- 2026-11-29 [score] First run: 7 pain points gave 5 proposed, 2 archived; blind calibration agreed 8/8. Pain points with zero willingness-to-pay quotes (landlord log, Calendly add-on) land near 50 and get archived, so Discover should hunt for price quotes. Crowded categories with free incumbents (Tally, Google Forms, Cal.com) earn competition_gap 1 even when the pain is real.
 
 ## Build
 
