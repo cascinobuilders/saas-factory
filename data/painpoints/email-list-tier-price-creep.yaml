@@ -1,0 +1,33 @@
+id: email-list-tier-price-creep
+title: Email platforms auto-upgrade you as your list grows and won't drop back down
+who: Creators and small online stores on Kit, Mailchimp or Klaviyo with growing lists full of inactive contacts
+problem: Email marketing tools bill by contact count, auto-upgrade when the list crosses a tier (often because of inactive contacts), and make it hard to move back down even after pruning. Merchants get surprise bills in the hundreds of dollars.
+sources:
+  - url: https://www.capterra.com/p/175000/Kit/reviews/
+    quote: "When I pruned inactive subscribers and dropped back under the tier, the higher price held."
+    site: capterra.com (Kit)
+    found: "2026-11-29"
+  - url: https://www.capterra.com/p/175000/Kit/reviews/
+    quote: "Pricing climbs fast as your subscriber list grows."
+    site: capterra.com (Kit)
+    found: "2026-11-29"
+  - url: https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "The most frustrating part is how difficult it is to simply reduce your billing plan."
+    site: apps.shopify.com (Klaviyo)
+    found: "2026-11-29"
+  - url: https://apps.shopify.com/klaviyo-email-marketing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "it will automatically bill me due to maxing the amount of subscribers"
+    site: apps.shopify.com (Klaviyo)
+    found: "2026-11-29"
+  - url: https://www.trustpilot.com/review/us5.admin.mailchimp.com
+    quote: "It rapidly gets very expensive compared to other similar options."
+    site: trustpilot.com (Mailchimp)
+    found: "2026-11-29"
+willingness_to_pay:
+  - "resulting in a charge of over $900 USD"
+existing_solutions:
+  - Manual list pruning inside each provider
+  - Switching to a cheaper provider
+first_seen: "2026-11-29"
+last_seen: "2026-11-29"
+mentions: 5

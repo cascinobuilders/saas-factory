@@ -1,0 +1,29 @@
+id: landlord-repair-handoff-log
+title: Small landlords lose track of repairs between tenant, vendor and owner
+who: Self-managing landlords and small rental hosts with about 1 to 20 units, often out of state
+problem: Repair requests arrive by text and phone, so owners lose track of who owns each job, whether the vendor showed up, and proof it was finished. Recurring tasks like filter swaps live in notes apps and spreadsheets.
+sources:
+  - url: https://www.biggerpockets.com/forums/52/topics/1321551-landlords-what-s-the-biggest-headache-when-something-breaks-at-your-property
+    quote: "For me it's never the repair itself, it's the paper trail afterward."
+    site: biggerpockets.com/forums
+    found: "2026-11-29"
+  - url: https://www.biggerpockets.com/forums/52/topics/1321502-property-managers-and-landlords-whats-the-hardest-part-of-keeping-up-with-your-rental
+    quote: "it's the handoffs between the tenant, the vendor, and the owner."
+    site: biggerpockets.com/forums
+    found: "2026-11-29"
+  - url: https://www.biggerpockets.com/forums/52/topics/1321722-how-do-multi-property-hosts-track-hvac-and-water-filter-swaps
+    quote: "turns into a messy Notes app or spreadsheet pretty fast."
+    site: biggerpockets.com/forums
+    found: "2026-11-29"
+  - url: https://www.biggerpockets.com/forums/52/topics/1319934-maintenance-requests-keep-coming
+    quote: "a log with one row per request"
+    site: biggerpockets.com/forums
+    found: "2026-11-29"
+willingness_to_pay: []
+existing_solutions:
+  - Notes apps, spreadsheets, shared calendars
+  - Full property-management suites (built for 200+ units)
+  - Several founder-pitched tools in the same threads (forum is vendor-heavy)
+first_seen: "2026-11-29"
+last_seen: "2026-11-29"
+mentions: 4

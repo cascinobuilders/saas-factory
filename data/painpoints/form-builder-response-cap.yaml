@@ -1,0 +1,34 @@
+id: form-builder-response-cap
+title: Occasional form users hit tiny response caps and pricey paywalls
+who: Small associations, nonprofits, event organisers and small businesses that run a few forms or surveys a year
+problem: Free form-builder plans close a form after about 10 responses a month, often mid-survey, and basics like a post-submit redirect or an email alert need a plan around $150. There is no fair option for someone who only needs a form for one or two events a year.
+sources:
+  - url: https://www.trustpilot.com/review/typeform.com?page=2
+    quote: "There's a 10 response per month limit. I learned this when my friend who was 11th said the survey was closed."
+    site: trustpilot.com (Typeform)
+    found: "2026-11-29"
+  - url: https://www.trustpilot.com/review/typeform.com?page=2
+    quote: "Very nice tool, very expensive pricing for an association which uses it for one or two events a year."
+    site: trustpilot.com (Typeform)
+    found: "2026-11-29"
+  - url: https://ca.trustpilot.com/review/typeform.com
+    quote: "basic post-completion redirects and simple email alerts are locked behind a $150 plan."
+    site: ca.trustpilot.com (Typeform)
+    found: "2026-11-29"
+  - url: https://ca.trustpilot.com/review/typeform.com
+    quote: "Asking for money for more than 10 submissions or to add a URL at the end is peak enshittifcation."
+    site: ca.trustpilot.com (Typeform)
+    found: "2026-11-29"
+  - url: https://www.capterra.com/p/158456/JotForm-4-0/reviews/?page=3
+    quote: "The user experience suffers when you send out a form, only to realize there are no credits left to receive the responses."
+    site: capterra.com (Jotform)
+    found: "2026-11-29"
+willingness_to_pay:
+  - "I had to pay $43 to continue the survey I had already sent out."
+  - "it's too expensive for occasional use"
+existing_solutions:
+  - Typeform and Jotform (monthly plans, low free caps)
+  - Google Forms and Tally exist but were not named by reviewers
+first_seen: "2026-11-29"
+last_seen: "2026-11-29"
+mentions: 5

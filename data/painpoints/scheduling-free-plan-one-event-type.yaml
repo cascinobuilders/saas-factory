@@ -1,0 +1,28 @@
+id: scheduling-free-plan-one-event-type
+title: Scheduling free plans allow one meeting type, forcing solo users to pay
+who: Solo founders, consultants and small teams using Calendly
+problem: Anyone needing more than one meeting type must buy a paid plan, and users still miss no-show tracking and meeting analytics. The core scheduler market is crowded, so the gap is narrow add-ons.
+sources:
+  - url: https://www.capterra.com/p/148036/Calendly/reviews/
+    quote: "The free version is way too limited if you need more than one event type, so you're basically forced to pay."
+    site: capterra.com (Calendly)
+    found: "2026-11-29"
+  - url: https://www.capterra.com/p/148036/Calendly/reviews/
+    quote: "The free version is too limited when you're trying to look professional with bigger retail buyers."
+    site: capterra.com (Calendly)
+    found: "2026-11-29"
+  - url: https://www.capterra.com/p/148036/Calendly/reviews/
+    quote: "The tool also needs some features like no show, show, integrations where the success rate can be calculated."
+    site: capterra.com (Calendly)
+    found: "2026-11-29"
+  - url: https://www.capterra.com/p/148036/Calendly/reviews/
+    quote: "the pricing for premium features feels a bit steep for a small team"
+    site: capterra.com (Calendly)
+    found: "2026-11-29"
+willingness_to_pay: []
+existing_solutions:
+  - Calendly paid plans
+  - Cal.com and many other schedulers (crowded)
+first_seen: "2026-11-29"
+last_seen: "2026-11-29"
+mentions: 4
