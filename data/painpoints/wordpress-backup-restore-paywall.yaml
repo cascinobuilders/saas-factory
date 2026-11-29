@@ -1,0 +1,35 @@
+id: wordpress-backup-restore-paywall
+title: WordPress site owners can make a free backup but must pay to restore or move it
+who: Small WordPress site owners and freelancers who occasionally restore a site or move it to a new host or domain
+problem: Popular free backup and migration plugins let you create a backup, then lock restoring, moving it to another server or domain, or pushing staging to live behind a yearly or monthly plan. People find out at the worst moment, when they need their data back, and want a one-off restore or move.
+sources:
+  - url: https://wordpress.org/support/topic/not-a-usable-backup-without-premium/
+    quote: "Backups created by this plugin can’t be restored or even extracted unless you buy the premium version."
+    site: wordpress.org (All-in-One WP Migration)
+    found: "2026-11-29"
+  - url: https://wordpress.org/support/topic/misleading-bait-tactics/
+    quote: "But you can never use or test any backup you make without paying for it."
+    site: wordpress.org (All-in-One WP Migration)
+    found: "2026-11-29"
+  - url: https://wordpress.org/support/topic/completely-misleading-migration-tool-creepy-support-experience/
+    quote: "When you actually try to RESTORE the backup you made, you find out it’s paywalled."
+    site: wordpress.org (All-in-One WP Migration)
+    found: "2026-11-29"
+  - url: https://wordpress.org/support/topic/advertised-as-a-usefull-plugin-to-migrate-but-its-fake/
+    quote: "advertised as migration tool, you need to have the paid pro version to move your website even to your own subdomain."
+    site: wordpress.org (WP STAGING)
+    found: "2026-11-29"
+  - url: https://wordpress.org/support/topic/careful-restore-may-cost-extra/
+    quote: "I could not restore my backup because my paid subscription was suddenly no longer eligible for restore."
+    site: wordpress.org (WP STAGING)
+    found: "2026-11-29"
+willingness_to_pay:
+  - "Instead, the plugin demanded I buy their paid plan and the lowest tier is $69 for 50 sites for one year."
+  - "I’d happily pay for a month so that I can push my changes"
+existing_solutions:
+  - All-in-One WP Migration (restore and large imports need a paid extension; the author disputes the limits in replies)
+  - WP STAGING Pro (restore to another server and push to live are Pro features)
+  - Manual restore through hosting control panel, FTP and phpMyAdmin (hard for non-technical owners)
+first_seen: "2026-11-29"
+last_seen: "2026-11-29"
+mentions: 5
