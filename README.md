@@ -1,8 +1,8 @@
 # saas-factory
 
 An AI-run micro-SaaS factory. Agents scan Reddit and review sites for complaints, build small
-paid tools that fix them, and drop any tool that doesn't earn. Taylor approves builds, launches,
-public posts, and kills that touch paying customers. Everything else runs on its own.
+paid tools that fix them, and drop any tool that doesn't earn. It runs autonomously: Taylor is asked
+only about public posts, refunds or kills that touch paying customers, and spending past the budget cap.
 
 Plan: https://claude.ai/artifact/Lp72wijgiYSbcek17Bzotu
 
@@ -11,11 +11,19 @@ Plan: https://claude.ai/artifact/Lp72wijgiYSbcek17Bzotu
 | Stage | Schedule | Instructions | Taylor's part |
 | --- | --- | --- | --- |
 | 1. Discover | Nightly | `factory/stages/discover.md` | None |
-| 2. Score | Nightly | `factory/stages/score.md` | Add `approved` to idea issues worth building |
-| 3. Build | Nightly | `factory/stages/build.md` | Review the preview, merge the PR |
-| 4. Launch | On approval | `factory/stages/launch.md` | Add `launch-approved`; OK any public post |
+| 2. Score | Nightly | `factory/stages/score.md` | None |
+| 3. Build | Nightly | `factory/stages/build.md` | None (ideas scoring 70+ are built automatically) |
+| 4. Launch | After a green build | `factory/stages/launch.md` | One-tap OK for public posts only |
 | 5. Track | Nightly | `factory/stages/track.md` | None |
 | 6. Kill or keep | Weekly | `factory/stages/review.md` | OK kills that affect paying customers |
+
+## Dashboard
+
+Results: https://claude.ai/artifact/13hB3pPy6Ujww1F1fQ7BQe
+
+The weekly review runs `npm run dashboard`, which writes `dashboard/*.json` from `data/`
+(and `data/waiting.yaml`, the short list of things only Taylor can do), then uploads each JSON file
+to the dashboard artifact and points its dataset at the new upload. `dashboard/index.html` is the page.
 
 Agents read and write plain files, so every decision is a reviewable commit:
 

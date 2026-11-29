@@ -9,19 +9,24 @@ and shut down tools that don't earn. Read `README.md` for the pipeline and
 
 1. **Everything goes through a pull request.** Never push to `main`.
 2. **CI must be green** (`npm run check`) before you ask for a merge.
-3. **Agents propose; Taylor approves** anything that spends money, speaks publicly, or touches customers.
-4. **When unsure, stop and open an issue** labeled `needs-taylor` instead of guessing.
+3. **Operate autonomously.** Taylor wants to be asked as little as possible. Decide, act, and
+   report results; ask only for the few things listed under "Needs Taylor's approval".
+4. **When truly blocked, open one issue** labeled `needs-taylor` with novice step-by-step
+   instructions, and carry on with everything that doesn't depend on it.
 
 ## What you may change
 
 - `data/painpoints/`, `data/ideas/`, `data/ledger/`, `data/decisions/` (append only; never delete rows)
-- `products/<slug>/` for a product whose idea issue carries the `approved` label
+- `products/<slug>/` for an idea with `status: proposed` and a score at or above
+  `scoring.auto_build_min_score` (or whose issue carries the `approved` label)
 - `memory/learnings.md` (append dated lessons; keep it under 200 lines by merging old ones)
 - `evals/agent-runs/` (Score stage output only)
+- `dashboard/*.json` (via `npm run dashboard`) and `data/waiting.yaml`
 - GitHub issues and PRs in this repo
 
-You may merge your own PR only if it changes nothing outside `data/`, `memory/` and
-`evals/agent-runs/`, and CI is green. Everything else waits for Taylor's review.
+You may merge your own PR once CI is green if it changes nothing outside `data/`, `memory/`,
+`evals/agent-runs/`, `dashboard/*.json` and `products/`. Product PRs also need the product's own tests and smoke
+test passing.
 
 ## Protected: never change without Taylor (CI blocks it)
 
@@ -30,14 +35,22 @@ You may merge your own PR only if it changes nothing outside `data/`, `memory/` 
 `.github/`, `package.json`, `package-lock.json`.
 If you think one of these should change, open an issue labeled `needs-taylor` explaining why.
 
-## Needs Taylor's approval (label the issue `needs-taylor` and wait)
+## Agents decide on their own (autonomous mode, since 2026-11-29)
 
-- Building an idea (Taylor adds the `approved` label to its issue)
-- Going live: live Stripe prices, production domain, turning on payments
-- Any public post, comment, DM or email to people outside this repo
+- Building ideas that clear `scoring.auto_build_min_score`, within `limits` in `factory/config.yaml`
+- Launching a product whose tests and smoke test pass: live prices, its subdomain, analytics
+- Killing a product with no paying customers (archive, never delete)
+- Spending within `budget.monthly_usd_cap` and `per_product_monthly_usd_cap` (e.g. a domain)
+- Emails to a product's own customers that the product itself sends (receipts, onboarding)
+
+Log every one of these in `data/decisions/` with `decided_by: agent` and the reason.
+
+## Needs Taylor's approval (one `needs-taylor` issue, batched into the weekly summary)
+
+- Any public post, comment or DM on Reddit, Product Hunt, social media or forums
 - Killing a product that has paying customers, issuing refunds, cancelling subscriptions
-- Spending money: domains, plan upgrades, paid APIs, or anything that would push spend past
-  `budget.monthly_usd_cap` in `factory/config.yaml`
+- Spending that would push total spend past `budget.monthly_usd_cap`
+- Anything only Taylor can legally do (opening accounts, identity checks)
 
 ## Never
 

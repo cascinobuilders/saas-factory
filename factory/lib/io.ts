@@ -21,7 +21,7 @@ export function listYaml(dir: string, { includeExamples = true } = {}): string[]
 
 export interface FactoryConfig {
   budget: { monthly_usd_cap: number; per_product_monthly_usd_cap: number };
-  scoring: { build_threshold: number; top_n_briefs: number; auto_approve_above: number | null };
+  scoring: { build_threshold: number; top_n_briefs: number; auto_build_min_score: number };
   kill_rules: KillRules;
   gates: Record<string, boolean>;
   limits: { max_products_in_build: number; max_live_products: number };

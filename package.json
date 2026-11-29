@@ -2,7 +2,9 @@
   "name": "saas-factory",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
@@ -11,7 +13,8 @@
     "guardrails": "tsx factory/scripts/check-guardrails.ts",
     "score": "tsx factory/scripts/score-ideas.ts",
     "verdicts": "tsx factory/scripts/kill-or-keep.ts",
-    "check": "npm run typecheck && npm test && npm run validate && npm run eval"
+    "check": "npm run typecheck && npm test && npm run validate && npm run eval",
+    "dashboard": "tsx factory/scripts/build-dashboard.ts"
   },
   "dependencies": {
     "yaml": "^2.6.1",

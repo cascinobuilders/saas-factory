@@ -1,0 +1,26 @@
+[
+ {
+  "stage": "Pain points found",
+  "count": 0
+ },
+ {
+  "stage": "Ideas scored",
+  "count": 0
+ },
+ {
+  "stage": "Queued to build",
+  "count": 0
+ },
+ {
+  "stage": "Building",
+  "count": 0
+ },
+ {
+  "stage": "Live",
+  "count": 0
+ },
+ {
+  "stage": "Killed",
+  "count": 0
+ }
+]
