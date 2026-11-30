@@ -1,0 +1,39 @@
+id: shopify-pdf-invoice-forced-subscription
+title: Shopify PDF invoice apps push simple invoicing into bigger subscriptions
+who: Small Shopify merchants, many in the EU, who just need PDF invoices or packing slips
+problem: Invoice apps pick the plan for the merchant based on order volume, lock basics like credit notes behind higher tiers, or cap downloads on paid plans. Long-time users of a ~$10/month invoice tool were suddenly asked to pay more, and they want cheap flat pricing for a simple job.
+sources:
+  - url: https://apps.shopify.com/order-printer-pro/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "I paid them 10$ every month. Suddenly, the service was disrupted and I was told I could either pay extra or start a free trial"
+    site: apps.shopify.com (Order Printer Pro)
+    found: "2026-11-30"
+  - url: https://apps.shopify.com/order-printer-pro/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "This app automatically calculates the plan you need to be on - so you are not able to manually select your plan"
+    site: apps.shopify.com (Order Printer Pro)
+    found: "2026-11-30"
+  - url: https://apps.shopify.com/order-printer-pro/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "You desreve the 1 star review as you now cost my business a monthly subscription from your greed."
+    site: apps.shopify.com (Order Printer Pro)
+    found: "2026-11-30"
+  - url: https://apps.shopify.com/sufio/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "$7 starter plan not possible not an option once installed, credit notes only in profesional plan."
+    site: apps.shopify.com (Sufio)
+    found: "2026-11-30"
+  - url: https://apps.shopify.com/sufio/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "They admitted it's possible but said I’d need to upgrade to their premium plan, which is 3x more expensive."
+    site: apps.shopify.com (Sufio)
+    found: "2026-11-30"
+  - url: https://apps.shopify.com/vify-order-printer/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "This app is very bad. I subscribed and paid, yet I can only download 10 invoices."
+    site: apps.shopify.com (Vify Order Printer)
+    found: "2026-11-30"
+willingness_to_pay:
+  - "I paid them 10$ every month."
+  - "$7 starter plan not possible not an option once installed"
+existing_solutions:
+  - Shopify's free first-party Order Printer app (narrows the gap)
+  - Order Printer Pro, Sufio, Vify (volume-based or tiered plans)
+  - "Possible niche: flat cheap pricing plus EU needs (credit notes, second language, EUR exchange rate)"
+first_seen: "2026-11-30"
+last_seen: "2026-11-30"
+mentions: 6

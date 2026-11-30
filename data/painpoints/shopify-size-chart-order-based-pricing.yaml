@@ -1,0 +1,36 @@
+id: shopify-size-chart-order-based-pricing
+title: Shopify size chart app moved from a flat fee to charging by order volume
+who: Small Shopify fashion, costume and pet-apparel stores that only need a size chart on product pages
+problem: Kiwi Size Chart replaced its flat ~$5-7/month plan with pricing based on the store's total orders and cut the number of charts allowed. A static size chart can now cost $150/month or over AUD 1,000 in a few months, so long-time users are leaving and want flat pricing.
+sources:
+  - url: https://apps.shopify.com/kiwi-sizing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Now we are being charged around $150 per month because the pricing is based on the number of orders."
+    site: apps.shopify.com (Kiwi Size Chart)
+    found: "2026-11-30"
+  - url: https://apps.shopify.com/kiwi-sizing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Now the price has gone up to $7.99, whilst you’re only allowed to publish 10 size charts."
+    site: apps.shopify.com (Kiwi Size Chart)
+    found: "2026-11-30"
+  - url: https://apps.shopify.com/kiwi-sizing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Why should I pay for orders that have absolutely nothing to do with this app?"
+    site: apps.shopify.com (Kiwi Size Chart)
+    found: "2026-11-30"
+  - url: https://apps.shopify.com/kiwi-sizing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "which resulted in charges of more than AUD 1,000 over just a few months."
+    site: apps.shopify.com (Kiwi Size Chart)
+    found: "2026-11-30"
+  - url: https://apps.shopify.com/kiwi-sizing/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "This is a very basic app that can quickly cost you hundreds a month."
+    site: apps.shopify.com (Kiwi Size Chart)
+    found: "2026-11-30"
+willingness_to_pay:
+  - "We used to pay around $5 to $7 per month."
+  - "I used to pay $6.99 a month and could publish up to 100 size charts."
+  - "Merchants should be charged based on actual usage, not their entire store's sales activity."
+existing_solutions:
+  - Kiwi Size Chart (free plan very limited; paid plans now scale with store orders)
+  - Size-chart blocks built into some themes
+  - Other size chart apps (not yet researched; evidence so far is one app)
+first_seen: "2026-11-30"
+last_seen: "2026-11-30"
+mentions: 5
