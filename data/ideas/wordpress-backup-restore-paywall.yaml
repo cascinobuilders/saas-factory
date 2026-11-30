@@ -1,0 +1,28 @@
+id: wordpress-backup-restore-paywall
+painpoint: wordpress-backup-restore-paywall
+pitch: Restore or move a WordPress site from your existing backup file for a
+  one-off fee, no yearly plan.
+price_usd_month: 9
+ratings:
+  frequency: 4
+  intensity: 5
+  willingness_to_pay: 3
+  buildability: 3
+  competition_gap: 3
+  distribution: 4
+  low_risk: 2
+rationale:
+  frequency: Five support topics across two popular plugins (All-in-One WP
+    Migration, WP STAGING).
+  intensity: People hit the paywall at the worst moment, when they need their site back.
+  willingness_to_pay: One "happily pay for a month" quote; $69 a year is seen as
+    too much for a one-off, so price must be low.
+  buildability: Restores across hosts hit file-size, timeout and database edge
+    cases; reading other plugins' backup formats adds work.
+  competition_gap: Manual restore is hard for non-technical owners; other plugins
+    exist but the evidence shows no one-off option.
+  distribution: The wordpress.org plugin directory is a strong free channel for this search.
+  low_risk: A bad restore can overwrite or break a live site.
+status: proposed
+regulated: false
+score: 71

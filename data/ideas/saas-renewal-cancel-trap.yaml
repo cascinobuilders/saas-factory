@@ -1,0 +1,31 @@
+id: saas-renewal-cancel-trap
+painpoint: saas-renewal-cancel-trap
+pitch: Forward your SaaS receipts and get a warning before every renewal and
+  notice deadline, with a direct link to the cancel page. No bank link needed.
+price_usd_month: 9
+ratings:
+  frequency: 4
+  intensity: 4
+  willingness_to_pay: 2
+  buildability: 4
+  competition_gap: 3
+  distribution: 2
+  low_risk: 3
+rationale:
+  frequency: Eight quotes across five products (DocuSign, Hootsuite, Trello, Loom,
+    Linktree).
+  intensity: Surprise charges of $240 to GBP 1,200 a year, sometimes after the
+    account was closed.
+  willingness_to_pay: The money quotes are losses, not prices anyone would pay for
+    a reminder tool; no direct evidence of paying to avoid this.
+  buildability: Parsing forwarded receipts and sending reminders is small; a
+    cancel-link directory needs upkeep.
+  competition_gap: Rocket Money is consumer and bank-linked, spend tools are
+    enterprise priced, leaving a cheap SMB gap.
+  distribution: No store or marketplace channel; reaching small-business owners
+    needs SEO or posts.
+  low_risk: Holds billing emails that may contain personal data, though nothing
+    regulated.
+status: proposed
+regulated: false
+score: 63
