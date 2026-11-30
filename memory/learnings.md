@@ -22,3 +22,4 @@ Format: `- YYYY-MM-DD [stage] lesson`. Merge or prune old lines to stay under 20
 ## Launch
 
 ## Track and kill/keep
+- 2026-11-30 [review] First weekly review: 0 live products, so no verdicts. The build queue (5 ideas at 70+) is blocked only on Taylor's Mac mini and Cloudflare/Polar accounts; branch protection is folded into the Mac mini setup, so it isn't a separate waiting item.
