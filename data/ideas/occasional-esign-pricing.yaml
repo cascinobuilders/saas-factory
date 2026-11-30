@@ -1,0 +1,29 @@
+id: occasional-esign-pricing
+painpoint: occasional-esign-pricing
+pitch: Pay-per-document e-signatures with credits that never expire, for people
+  who send a few documents a month.
+price_usd_month: 5
+ratings:
+  frequency: 3
+  intensity: 3
+  willingness_to_pay: 2
+  buildability: 2
+  competition_gap: 1
+  distribution: 2
+  low_risk: 2
+rationale:
+  frequency: Five quotes, but all about one product (DocuSign) on two sites.
+  intensity: Annoying caps and confusing pricing, but people still get their
+    documents signed.
+  willingness_to_pay: Users already balk at $5/month and 14 EUR for 5 sends; the
+    complaint leans toward paying less, not paying differently.
+  buildability: Legally sound signatures need audit trails, identity and
+    tamper-evidence work, which is more than a small build.
+  competition_gap: Dropbox Sign, PandaDoc, Zoho Sign and free open-source Docuseal
+    crowd the space.
+  distribution: No store channel; would compete on crowded "DocuSign alternative"
+    search terms.
+  low_risk: A flawed signature trail could void someone's contract.
+status: archived
+regulated: false
+score: 45

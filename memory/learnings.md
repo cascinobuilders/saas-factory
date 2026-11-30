@@ -15,6 +15,7 @@ Format: `- YYYY-MM-DD [stage] lesson`. Merge or prune old lines to stay under 20
 
 ## Score
 - 2026-11-29 [score] First run: 7 pain points gave 5 proposed, 2 archived; blind calibration agreed 8/8. Pain points with zero willingness-to-pay quotes (landlord log, Calendly add-on) land near 50 and get archived, so Discover should hunt for price quotes. Crowded categories with free incumbents (Tally, Google Forms, Cal.com) earn competition_gap 1 even when the pain is real.
+- 2026-11-30 [score] 5 new pain points: 3 cleared 70 (size chart 78, PDF invoice 72, WP restore 71), renewal tracker 63, e-sign 45 archived. Single-product evidence (Kiwi, DocuSign) capped frequency at 3; loss quotes ("charged me $240") are not willingness to pay, so the renewal-trap idea got WTP 2. Shopify flat-price replacements keep scoring highest because the App Store gives distribution 4. Blind calibration 8/8 again.
 
 ## Build
 

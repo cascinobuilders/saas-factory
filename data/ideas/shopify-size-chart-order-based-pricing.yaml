@@ -1,0 +1,27 @@
+id: shopify-size-chart-order-based-pricing
+painpoint: shopify-size-chart-order-based-pricing
+pitch: A Shopify size chart app with unlimited charts for one flat monthly price
+  that never scales with your orders.
+price_usd_month: 5
+ratings:
+  frequency: 3
+  intensity: 4
+  willingness_to_pay: 4
+  buildability: 5
+  competition_gap: 3
+  distribution: 4
+  low_risk: 5
+rationale:
+  frequency: Five dated reviews, but all on one app (Kiwi Size Chart).
+  intensity: Bills jumped from about $6 to $150 a month, over AUD 1,000 in a few months.
+  willingness_to_pay: Merchants paid $5 to $7 a month for years and say so; they
+    object to order-based pricing, not paying.
+  buildability: A static chart block via a theme app extension is a very small build.
+  competition_gap: Other size chart apps and theme blocks exist but were not
+    researched; the stated gap is flat, unlimited pricing.
+  distribution: Shopify App Store search puts us next to the app merchants are leaving.
+  low_risk: Display-only content on product pages; nothing touches orders or
+    customer data.
+status: proposed
+regulated: false
+score: 78

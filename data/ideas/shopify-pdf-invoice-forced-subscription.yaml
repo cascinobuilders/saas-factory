@@ -1,0 +1,30 @@
+id: shopify-pdf-invoice-forced-subscription
+painpoint: shopify-pdf-invoice-forced-subscription
+pitch: A Shopify app for PDF invoices, packing slips and credit notes at one
+  flat low price, whatever your order volume.
+price_usd_month: 5
+ratings:
+  frequency: 4
+  intensity: 3
+  willingness_to_pay: 4
+  buildability: 4
+  competition_gap: 2
+  distribution: 4
+  low_risk: 3
+rationale:
+  frequency: Six recent 1-2 star reviews across three invoice apps.
+  intensity: Forced upgrades and download caps on a routine task; irritating but
+    rarely store-breaking.
+  willingness_to_pay: Merchants paid $10 a month for years and asked for the $7
+    starter plan; they want flat pricing, not free.
+  buildability: Shopify order APIs plus PDF templates; credit notes and EU invoice
+    fields add some care.
+  competition_gap: Shopify's free first-party Order Printer covers basics; the gap
+    is flat pricing with credit notes.
+  distribution: Shopify App Store search lists us beside the apps merchants are
+    complaining about.
+  low_risk: Invoices must carry correct tax fields in the EU, so template mistakes
+    reach customers.
+status: proposed
+regulated: false
+score: 72
