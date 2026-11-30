@@ -1,0 +1,35 @@
+id: atlassian-app-license-all-users
+title: Jira and Confluence apps must be licensed for every user on the site, even when only a few use them
+who: Jira and Confluence Cloud admins at small and mid-size teams, and large orgs where one department needs a Marketplace app
+problem: Atlassian Marketplace apps are billed at the full user tier of the Jira or Confluence site, so a team that needs an app for 3, 50 or 500 people pays for every user on the site. Admins keep asking for a way to license an app for a subset of users, and the answer is always no.
+sources:
+  - url: https://community.atlassian.com/forums/Jira-questions/Is-There-a-Way-to-Pay-for-Jira-Plugin-Licenses-Only-for-Active/qaq-p/3024633
+    quote: "However, only a few users actively need access to the plugin."
+    site: community.atlassian.com (Jira questions)
+    found: "2026-11-30"
+  - url: https://community.atlassian.com/forums/Jira-questions/Jira-Marketplace-App-for-smaller-groups/qaq-p/3102335
+    quote: "so that we don't pay all 500 licenses for an app that is used by only 50 or 100 or 200 users"
+    site: community.atlassian.com (Jira questions)
+    found: "2026-11-30"
+  - url: https://community.atlassian.com/forums/Jira-questions/Jira-Marketplace-App-for-smaller-groups/qaq-p/3102335
+    quote: "we'd rather give up on all of that, instead of paying 5-6 times more than actually using the apps"
+    site: community.atlassian.com (Jira questions)
+    found: "2026-11-30"
+  - url: https://community.atlassian.com/forums/New-to-Jira-discussions/Why-are-plugins-priced-based-on-total-Jira-users-instead-of/td-p/1427123
+    quote: "You have to pay for 47 people who have never heard of, and will never use, this plugin."
+    site: community.atlassian.com (New to Jira discussions)
+    found: "2026-11-30"
+  - url: https://community.atlassian.com/forums/Confluence-questions/Options-to-Limit-Marketplace-App-Licensing-to-Only-500-Users/qaa-p/3193943
+    quote: "it appears we would be billed for all 10,000 users even though only a small group would use/need the app."
+    site: community.atlassian.com (Confluence questions)
+    found: "2026-11-30"
+willingness_to_pay:
+  - "I don't understand why plugins aren't simply priced for the specific number of users that will actually use them."
+existing_solutions:
+  - Atlassian Marketplace apps (licensing rule is platform-wide, so any Marketplace app inherits it; Atlassian points to feature request MP-88 and future app editions)
+  - Workaround of a separate Atlassian site with its own smaller user pool
+  - A standalone tool outside the Marketplace could price per actual user, but loses native Jira integration and Marketplace distribution
+  - "Note: thread dates were not shown in fetched pages; thread 1427123 is several years old, 3193943 is recent. Pain is long-running, not a fresh spike."
+first_seen: "2026-11-30"
+last_seen: "2026-11-30"
+mentions: 4
