@@ -1,0 +1,35 @@
+id: occasional-esign-pricing
+title: Occasional senders pay for a whole e-signature plan to send a few documents
+who: Freelancers and very small businesses that send a handful of documents for signature a month, with occasional spikes
+problem: DocuSign's low plans cap monthly sends with no way to buy extra envelopes, and upgrading is a big jump for people who send rarely and irregularly. They want simple pay-per-document pricing or credits that don't expire.
+sources:
+  - url: https://www.trustpilot.com/review/docusign.com
+    quote: "I upgraded, paying quite a bit more, but got no extra 'sends'."
+    site: trustpilot.com (DocuSign)
+    found: "2026-11-30"
+  - url: https://www.trustpilot.com/review/docusign.com
+    quote: "charges exorbitant fees to digitally sign documents"
+    site: trustpilot.com (DocuSign)
+    found: "2026-11-30"
+  - url: https://www.capterra.com/p/121506/Docusign/reviews/?rating=1
+    quote: "Personal (the lowest plan) costs $5/month and you cannot purchase additional envelopes."
+    site: capterra.com (DocuSign)
+    found: "2026-11-30"
+  - url: https://www.capterra.com/p/121506/Docusign/reviews/?rating=1
+    quote: "smaller teams are frequently penalized by strict monthly envelope quotas, expensive overage fees"
+    site: capterra.com (DocuSign)
+    found: "2026-11-30"
+  - url: https://www.capterra.com/p/121506/Docusign/reviews/?rating=1
+    quote: "some features and pricing can be confusing for occasional users"
+    site: capterra.com (DocuSign)
+    found: "2026-11-30"
+willingness_to_pay:
+  - "I only send a few documents a month."
+  - "paying 14€ for 5 enclaves is stupid high"
+existing_solutions:
+  - Dropbox Sign, Adobe Sign, PandaDoc, SignNow, Zoho Sign
+  - Docuseal and other free or open-source tiers (crowded space; angle is non-expiring credits and simple pricing)
+  - "Evidence is one product (DocuSign) across two sites; needs a second product to be solid"
+first_seen: "2026-11-30"
+last_seen: "2026-11-30"
+mentions: 5

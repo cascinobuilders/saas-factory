@@ -1,0 +1,49 @@
+id: saas-renewal-cancel-trap
+title: Small businesses get caught by surprise SaaS renewals and hard-to-cancel plans
+who: Small-business owners and solo operators paying for several SaaS tools on annual plans or trials that roll into paid plans
+problem: Trials quietly convert to paid plans, annual renewals and long notice periods (DocuSign's 45 days) catch people off guard, and the cancel path is hidden or broken. They have no single place that warns them before each renewal and cancellation deadline and links straight to the cancel page.
+sources:
+  - url: https://www.trustpilot.com/review/docusign.com
+    quote: "they also stipulate a 45 day cancellation notice which was not advised when signing up"
+    site: trustpilot.com (DocuSign)
+    found: "2026-11-30"
+  - url: https://www.trustpilot.com/review/docusign.com
+    quote: "Docusign is simply non-transparent with respect to renewals."
+    site: trustpilot.com (DocuSign)
+    found: "2026-11-30"
+  - url: https://www.trustpilot.com/review/hootsuite.com
+    quote: "We closed our account with them in2021, but still every year they charge my card £1200."
+    site: trustpilot.com (Hootsuite)
+    found: "2026-11-30"
+  - url: https://www.trustpilot.com/review/hootsuite.com
+    quote: "They will scam you by hiding ridiculous renewal terms in their contracts"
+    site: trustpilot.com (Hootsuite)
+    found: "2026-11-30"
+  - url: https://www.trustpilot.com/review/trello.com
+    quote: "a trial is ticking towards a paid subscription in the background."
+    site: trustpilot.com (Trello)
+    found: "2026-11-30"
+  - url: https://www.trustpilot.com/review/trello.com
+    quote: "It's impossible to cancel the subscription. Once you have it, you'll pay for life."
+    site: trustpilot.com (Trello)
+    found: "2026-11-30"
+  - url: https://www.trustpilot.com/review/loom.com
+    quote: "And when clicking on manage you cant cancel the plan."
+    site: trustpilot.com (Loom)
+    found: "2026-11-30"
+  - url: https://www.trustpilot.com/review/linktr.ee
+    quote: "My plan is scheduled to auto-renew in early December"
+    site: trustpilot.com (Linktree)
+    found: "2026-11-30"
+willingness_to_pay:
+  - "I was charged CAD $378.00 on March-10-2026 for my annual renewal for my DocuSign account."
+  - "I noticed Atlassian charged me $240 in July."
+  - "paying $144 for an entire year is way overpriced"
+existing_solutions:
+  - Rocket Money / Truebill (consumer-focused, require a bank connection)
+  - Spendflo, Vendr, Cledara (SaaS spend management priced for mid-size and enterprise)
+  - Spreadsheets and calendar reminders
+  - "Gap: cheap SMB tool that reads forwarded receipts, needs no bank link, tracks notice periods and links to cancel pages"
+first_seen: "2026-11-30"
+last_seen: "2026-11-30"
+mentions: 8
