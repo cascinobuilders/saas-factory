@@ -1,0 +1,38 @@
+id: shopify-back-in-stock-alert-pricing
+title: Shopify back-in-stock alert apps went from free to costly subscriptions
+who: Small Shopify stores (toys, herbal goods, collectibles) that just want to email shoppers when an item is restocked
+problem: The two most-installed back-in-stock alert apps moved small stores onto paid plans in 2026. CWILL ended its unlimited free plan in April 2026, and Notify Me! pushes tiny shops into $300-400/year plans, with one store paying over $500/month. Merchants say they are paying a lot for a single job, sending a restock email.
+sources:
+  - url: https://apps.shopify.com/preorder-back-in-stock/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "This app charges $500+/month for one job: send notifications."
+    site: apps.shopify.com (Notify Me! Back in Stock Alert, WJD Exclusives, 2026-01-16)
+    found: "2026-12-01"
+  - url: https://apps.shopify.com/preorder-back-in-stock/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "forcing tiny businesses into $300-400/year payment simply to show when something is low in stock"
+    site: apps.shopify.com (Notify Me! Back in Stock Alert, Woodland Herbal, 2026-03-07)
+    found: "2026-12-01"
+  - url: https://apps.shopify.com/preorder-back-in-stock/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Unless you're willing to pay a lot, this is a bad option"
+    site: apps.shopify.com (Notify Me! Back in Stock Alert, District Mystic Emporium, 2026-10-06)
+    found: "2026-12-01"
+  - url: https://apps.shopify.com/email-1/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "app gone paid after being unlimited free."
+    site: apps.shopify.com (CWILL Back in Stock Notify Me!, atwoodtoys, 2026-04-28)
+    found: "2026-12-01"
+  - url: https://apps.shopify.com/email-1/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "there was a sudden price increase without any prior notice"
+    site: apps.shopify.com (CWILL Back in Stock Notify Me!, Japanese store, edited 2026-04-27)
+    found: "2026-12-01"
+  - url: https://apps.shopify.com/email-1/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "App went paid"
+    site: apps.shopify.com (CWILL Back in Stock Notify Me!, Atwood Rope MFG, 2026-04-28)
+    found: "2026-12-01"
+willingness_to_pay: []
+existing_solutions:
+  - Notify Me! Back in Stock Alert (4,000+ reviews, mostly 5-star; vendor says it is "refining how plans work for businesses of different sizes")
+  - CWILL Back in Stock Notify Me! (free plan ended mid-April 2026; vendor says notices went out from early March and offered 50% off the first month)
+  - Email platforms such as Klaviyo offer back-in-stock flows inside a broader email subscription (not checked tonight)
+  - No stated price merchants would pay yet; the pain is cost relative to a single simple job
+first_seen: "2026-12-01"
+last_seen: "2026-12-01"
+mentions: 6
