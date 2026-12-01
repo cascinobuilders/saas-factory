@@ -1,0 +1,29 @@
+id: atlassian-app-license-all-users
+painpoint: atlassian-app-license-all-users
+pitch: A standalone Jira companion tool, linked by the Jira API, that bills only
+  for the people who actually use it instead of every user on the site.
+price_usd_month: 15
+ratings:
+  frequency: 4
+  intensity: 3
+  willingness_to_pay: 2
+  buildability: 2
+  competition_gap: 2
+  distribution: 1
+  low_risk: 4
+rationale:
+  frequency: Four separate community threads over several years, from 50-user
+    teams to 10,000-user sites.
+  intensity: Admins say they would rather give up apps than pay 5 to 6 times their
+    real usage, but nothing is broken.
+  willingness_to_pay: The only quote asks for per-user pricing; no one names a
+    price they would pay.
+  buildability: The licensing rule binds every Marketplace app, so the fix must be
+    a standalone tool that rebuilds some app's function outside Jira.
+  competition_gap: The gap is a platform rule rather than a missing product, and
+    leaving the Marketplace gives up native integration.
+  distribution: Outside the Marketplace there is no built-in channel to Jira admins.
+  low_risk: Reads Jira data through OAuth; no money or regulated data involved.
+status: archived
+regulated: false
+score: 51

@@ -1,0 +1,29 @@
+id: shopify-back-in-stock-alert-pricing
+painpoint: shopify-back-in-stock-alert-pricing
+pitch: A Shopify back-in-stock alert app that emails shoppers when an item is
+  restocked, for one small flat monthly price.
+price_usd_month: 5
+ratings:
+  frequency: 4
+  intensity: 3
+  willingness_to_pay: 2
+  buildability: 4
+  competition_gap: 2
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Six dated 2026 reviews across the two most-installed apps in the category.
+  intensity: One store pays over $500 a month and others call $300 to $400 a year
+    too much for one job, but alerts still work.
+  willingness_to_pay: No merchant names a price they would pay; complaints are
+    about forced costs, which are not willingness to pay.
+  buildability: Signup block via a theme app extension plus an inventory webhook
+    and transactional email; email sending adds some work.
+  competition_gap: Notify Me! has 4,000+ mostly 5-star reviews, and other alert
+    apps and Klaviyo flows were not checked.
+  distribution: Shopify App Store search puts us next to the apps merchants are leaving.
+  low_risk: Stores shopper email addresses and sends email, so it needs consent
+    and unsubscribe handling, but nothing regulated.
+status: proposed
+regulated: false
+score: 63
