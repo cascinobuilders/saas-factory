@@ -19,11 +19,29 @@ sources:
     quote: "In the end I opted to roll my own invoicing solution and keep Harvest for time tracking"
     site: news.ycombinator.com
     found: "2026-11-29"
+  - url: https://news.ycombinator.com/item?id=50420035
+    quote: "They tried to increase our prices about 800%."
+    site: news.ycombinator.com (RIP, Harvest; cameldrv)
+    found: "2026-12-01"
+  - url: https://news.ycombinator.com/item?id=50420035
+    quote: "Bending Spoons tried to 2x my Harvest bill on the usage-based plan"
+    site: news.ycombinator.com (RIP, Harvest; mherrmann)
+    found: "2026-12-01"
+  - url: https://news.ycombinator.com/item?id=50420035
+    quote: "Until this year when they dumped us over into \"enterprise\" and charged my business card TWENTY THOUSAND DOLLARS."
+    site: news.ycombinator.com (RIP, Harvest; boie0025)
+    found: "2026-12-01"
+  - url: https://news.ycombinator.com/item?id=50420035
+    quote: "We were able to build a replacement in an afternoon with the features we use."
+    site: news.ycombinator.com (RIP, Harvest; px1999)
+    found: "2026-12-01"
 willingness_to_pay:
   - "Flat rate pricing not seat based!"
+  - "It just worked; it did what we needed, and I didn't think twice about the $1500/yr or so bill"
 existing_solutions:
   - Harvest, QuickBooks, billable.to, Kimai, InvoicePlane
   - Several new Show HN Harvest alternatives (crowded but fresh demand)
+  - Commenters on the RIP, Harvest thread (450 points) moved to Clockify, Waveapps, Odoo CE or home-built tools; several rebuilt just the invoicing from a Harvest export
 first_seen: "2026-11-29"
-last_seen: "2026-11-29"
-mentions: 4
+last_seen: "2026-12-01"
+mentions: 8
