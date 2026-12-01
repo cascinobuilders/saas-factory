@@ -1,0 +1,29 @@
+id: automation-task-limit-tier-jump
+painpoint: automation-task-limit-tier-jump
+pitch: Flat-price automations for small service businesses, a few common recipes
+  with no task counting.
+price_usd_month: 19
+ratings:
+  frequency: 3
+  intensity: 4
+  willingness_to_pay: 3
+  buildability: 2
+  competition_gap: 1
+  distribution: 2
+  low_risk: 3
+rationale:
+  frequency: Three sources across two vendors (Zapier, Zoho Flow).
+  intensity: Automations were locked mid-season and Tables records were cut 90%.
+  willingness_to_pay: These users already pay for automation tiers and Zoho task
+    packs start at 49 euros a month; they object to the jump, not to paying.
+  buildability: Every recipe needs its own integrations and reliable job running,
+    which is far beyond a small build.
+  competition_gap: Make, n8n and others already sell cheaper or self-hosted
+    automation, and the users themselves name them.
+  distribution: No marketplace to list in; we would compete in search with
+    well-funded automation brands.
+  low_risk: Moves customers' business data between apps, so failures hurt their
+    operations.
+status: archived
+regulated: false
+score: 54
