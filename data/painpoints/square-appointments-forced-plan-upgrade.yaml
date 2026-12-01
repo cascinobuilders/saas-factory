@@ -1,0 +1,36 @@
+id: square-appointments-forced-plan-upgrade
+title: Solo service providers forced from Square Appointments Plus ($29) onto Square Plus ($49)
+who: Solo practitioners on Square Appointments (massage therapists, booth-renter hairstylists, other one-person service businesses)
+problem: Square is moving Appointments Plus subscribers ($29/month) onto its bundled Square Plus plan ($49/month), with an automatic switch on October 11 and no opt-out, per the merchants posting. Solo practitioners say they only need booking, reminders and payments, not the extra bundled features, and are shopping for cheaper booking tools. One poster is already building their own Square Appointments replacement.
+sources:
+  - url: https://community.squareup.com/t5/Feedback-Discussions/Forced-into-Square-Plus/td-p/847889
+    quote: "Square is forcing us onto a plan 70% more expensive for features we'll never use."
+    site: community.squareup.com (Curious-George, 2026-08-13)
+    found: "2026-12-01"
+  - url: https://community.squareup.com/t5/Feedback-Discussions/Forced-into-Square-Plus/m-p/847957
+    quote: "I'm a solo practitioner and don't need all these useless \"new\" features."
+    site: community.squareup.com (BodywoRx, solo practitioner, 2026-08-14)
+    found: "2026-12-01"
+  - url: https://community.squareup.com/t5/Feedback-Discussions/Forced-into-Square-Plus/m-p/850777
+    quote: "Now, being foeced over has encouraged me to look for a cheaper plan."
+    site: community.squareup.com (Hcgrodzki, booth renter hairstylist, date shown only as a weekday)
+    found: "2026-12-01"
+  - url: https://community.squareup.com/t5/Feedback-Discussions/Forced-into-Square-Plus/m-p/847892
+    quote: "This forced upgrade is motivating me toward having claude build a dupe of square appointments and offer it for free."
+    site: community.squareup.com (oconor, 2026-08-13)
+    found: "2026-12-01"
+  - url: https://community.squareup.com/t5/Appointments-Bookings/Square-Plus-Plan/m-p/823413
+    quote: "Is my monthly subscription really jumping $20 a month, over 40%, with nothing I can do about it?"
+    site: community.squareup.com (Milkweedbst, sole practitioner, 2025-10-30)
+    found: "2026-12-01"
+willingness_to_pay:
+  - 'Milkweedbst, sole practitioner, prior spend on the plan being retired: "I have been using the $29 Plus plan for many months and have been satisfied."' 
+  - 'BodywoRx, about Vagaro as the alternative they would pay for: "It''s $24 and you get a slick card reader with a built in screen for free."' 
+existing_solutions:
+  - Square Plus at $49/month (bundles appointments with features solo users say they don't need)
+  - Vagaro (about $24/month per one poster), plus crowded general schedulers (Acuity, Calendly, Cal.com, Setmore)
+  - Square staff said in Nov 2025 that plan prices were not changing then (only online processing fees, 2.9% to 3.3%); the forced switch came in a later 2026 notice, per the Aug 2026 thread, not confirmed with Square
+  - Booking is a crowded category; the gap is a cheap booking add-on that works with existing Square card readers and payments, not a new scheduler
+first_seen: "2026-12-01"
+last_seen: "2026-12-01"
+mentions: 5
