@@ -1,0 +1,36 @@
+id: shopify-bundle-app-store-order-pricing
+title: Shopify bundle apps charge by every store order, so small shops pay a lot for a few bundles
+who: Small Shopify stores that sell a handful of bundles or kits a month (books, beauty, home goods, accessories)
+problem: Shopify bundle and kit apps cap their free and low plans by total monthly store orders, not by bundle orders, so a store that sells only a few bundles is pushed onto a paid tier as soon as its overall sales grow, even counting orders from before the app was installed. Merchants also say the advertised free plans lock most features behind upgrade banners, and report surprise annual charges. One store selling about 10 bundles a month works out the app costs it $2.40 per bundle.
+sources:
+  - url: https://apps.shopify.com/simple-bundles/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "The app advertised a \"free plan\" with a limit of 50 monthly orders."
+    site: apps.shopify.com (Simple Bundles & Kits, Glowthie, 2026-10-13)
+    found: "2026-12-02"
+  - url: https://apps.shopify.com/simple-bundles/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "If you have had 50 orders in your past month (before the app was even installed) you will have to pay,"
+    site: apps.shopify.com (Simple Bundles & Kits, HOMELife Technology, 2026-04-01; also "The free version is a lie.")
+    found: "2026-12-02"
+  - url: https://apps.shopify.com/reviews/2129397
+    quote: "Since we only sell about 10 bundles per month, those bundles are costing us an extra $2.40 per bundle."
+    site: apps.shopify.com (Simple Bundles & Kits, CPLI / Command Performance Books, edited 2026-04-07)
+    found: "2026-12-02"
+  - url: https://apps.shopify.com/bundler-product-bundles/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "They advertise lots of features in the Free plan but everything I tried to set up came up with a banner"
+    site: apps.shopify.com (Bundler » Product Bundles App, CANHAUS, 2026-04-29)
+    found: "2026-12-02"
+  - url: https://apps.shopify.com/bundler-product-bundles/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Free plan is advertised to have Product page upsells"
+    site: apps.shopify.com (Bundler » Product Bundles App, Water Stop Pro, 2025-12-03)
+    found: "2026-12-02"
+willingness_to_pay:
+  - 'CPLI, current spend they accept for about 10 bundles a month: "we were refunded and told to change our plan to the $14 a month or $140 a year plan."'
+  - 'Simple Bundles listing (2026-12-02): Free "3 bundles and 50 monthly orders"; Basic "$24 / month" ("$14/mo for stores <100 monthly orders"); Grow & Advanced "$39 / month"; Plus "$149 / month"'
+existing_solutions:
+  - Simple Bundles & Kits (Freshly Commerce); limits count every store order, per the vendor reply quoted in the CPLI review
+  - Bundler » Product Bundles App; free plan, top plan "$19.99 USD per month" per a vendor reply
+  - Shopify's own free Shopify Bundles app covers fixed bundles; many other bundle/upsell apps (Kaching, Easy Bundles, MaxBundle), so the category is crowded
+  - The gap is a flat, cheap price not tied to total store orders, not a new feature
+first_seen: "2026-12-02"
+last_seen: "2026-12-02"
+mentions: 5
