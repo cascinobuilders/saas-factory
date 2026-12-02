@@ -1,0 +1,31 @@
+id: square-appointments-forced-plan-upgrade
+painpoint: square-appointments-forced-plan-upgrade
+pitch: A cheap booking page and reminder tool for solo practitioners leaving
+  Square Appointments Plus, for one small flat monthly price.
+price_usd_month: 12
+ratings:
+  frequency: 3
+  intensity: 4
+  willingness_to_pay: 3
+  buildability: 3
+  competition_gap: 1
+  distribution: 2
+  low_risk: 3
+rationale:
+  frequency: Five posts, but all from Square's own community and mostly one 2026
+    thread about a single vendor's change.
+  intensity: A forced 40 to 70% price jump with no opt-out has users actively
+    shopping for alternatives.
+  willingness_to_pay: Users say they were happy paying $29 and one names Vagaro at
+    $24 as what they'd switch to, so they will pay, just less.
+  buildability: Booking, reminders and payments is a real app; keeping Square card
+    readers and payments working adds integration work.
+  competition_gap: Booking is crowded (Vagaro, Acuity, Calendly, Cal.com,
+    Setmore), and the evidence names a cheaper paid alternative already.
+  distribution: No marketplace reach shown in the evidence; we would have to find
+    solo practitioners one by one.
+  low_risk: Holds client appointments and touches payments, and depends on a
+    single platform's rules.
+status: archived
+regulated: false
+score: 57

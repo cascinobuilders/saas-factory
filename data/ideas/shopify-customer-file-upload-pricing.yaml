@@ -1,0 +1,31 @@
+id: shopify-customer-file-upload-pricing
+painpoint: shopify-customer-file-upload-pricing
+pitch: A Shopify product-page file upload field for custom-product stores, with
+  no file cap, for one small flat monthly price.
+price_usd_month: 5
+ratings:
+  frequency: 4
+  intensity: 3
+  willingness_to_pay: 3
+  buildability: 4
+  competition_gap: 2
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Six dated reviews and posts across the two main upload apps and the
+    Shopify community, from 2024 to 2026.
+  intensity: A silent cutoff of the upload field costs sales, but most complaints
+    are about price, not a broken store.
+  willingness_to_pay: One store had the unlimited plan at a lower price before it
+    doubled, and $9.99 is the price people balk at, so a lower flat price has
+    room.
+  buildability: Theme app extension for the field plus file storage and order
+    attachment; storage costs and file handling add some work.
+  competition_gap: Ten-plus upload and options apps exist; the gap is only a flat,
+    cheap, uncapped plan.
+  distribution: Shopify App Store search puts us next to the apps merchants are leaving.
+  low_risk: Stores shopper-uploaded files, so it needs size limits and abuse
+    handling, but nothing regulated.
+status: proposed
+regulated: false
+score: 68
