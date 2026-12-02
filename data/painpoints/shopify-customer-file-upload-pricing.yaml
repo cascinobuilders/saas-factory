@@ -1,0 +1,41 @@
+id: shopify-customer-file-upload-pricing
+title: Shopify stores selling custom products pay monthly app fees just to let a shopper upload a file
+who: Small Shopify stores selling custom or personalized products (decals, printed apparel, sports gear, games, gifts)
+problem: Shopify product pages have no built-in "upload your artwork/photo" field, so custom-product sellers install a file-upload or personalizer app. Merchants say the advertised free plans are not usable on a live store, free tiers cut off at a small file cap with no warning (the upload field silently disappears, so sales drop), and prices on unlimited plans have more than doubled or tripled. They see file upload as basic functionality that should not need a separate subscription.
+sources:
+  - url: https://apps.shopify.com/uploadery/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "No free plan actually available"
+    site: apps.shopify.com (File Upload by Uploadery, GameCraft, 2026-05-31)
+    found: "2026-12-02"
+  - url: https://apps.shopify.com/uploadery/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "There's no FREE plan! When I add this to Shopify it automatically wants me to approve the \"Uploadery Professional\" for $9.99. No other option available."
+    site: apps.shopify.com (File Upload by Uploadery, Tee Asylum LLC, 2026-05-14)
+    found: "2026-12-02"
+  - url: https://apps.shopify.com/uploadery/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "they charge you extra if you want to allow customers to upload their files which is a basic functionality"
+    site: apps.shopify.com (File Upload by Uploadery, Fc Sports, 2025-02-06)
+    found: "2026-12-02"
+  - url: https://apps.shopify.com/fileupload/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "there was no notification or indication the upload field disappeared from my store."
+    site: apps.shopify.com (File Upload & Image - Uploadly, Toucan Studio, 2025-03-17, free plan file cap)
+    found: "2026-12-02"
+  - url: https://apps.shopify.com/fileupload/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "The app works effectively only on the Unlimited plan, but the price more than doubled"
+    site: apps.shopify.com (File Upload & Image - Uploadly, Print it Decals, 2024-12-23)
+    found: "2026-12-02"
+  - url: https://community.shopify.com/t/protection-against-excessive-app-subscription-price-increases/608189
+    quote: "one of the apps sent me a notification that they would be raising the subscription price by OVER 300%."
+    site: community.shopify.com (CPP-CEO, sells personalized products, 2026-04-17)
+    found: "2026-12-02"
+willingness_to_pay:
+  - 'Tee Asylum LLC, price of the only plan offered (a price they balked at for this one feature): "Uploadery Professional" for $9.99'
+  - 'Print it Decals, prior spend: had the Unlimited plan installed on another store "at a much lower cost" before the price more than doubled'
+existing_solutions:
+  - File Upload by Uploadery (ShopPad); vendor says the free plan is only for Partner/development stores and live stores need a paid plan
+  - File Upload & Image - Uploadly (Inspon Tech); free plan capped at 20 files total per the vendor; vendor disputes the price-doubling account
+  - Product personalizer apps (e.g. Teeinblue, $49/month for up to 100 orders per a community reply), plus many product-options apps that bundle a file field
+  - Community replies suggest building a theme custom section/block instead, which needs developer skills
+  - Crowded app category (10+ upload apps); the gap is a flat, cheap, no-cap upload field, not a new feature
+first_seen: "2026-12-02"
+last_seen: "2026-12-02"
+mentions: 6

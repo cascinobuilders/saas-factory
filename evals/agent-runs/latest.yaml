@@ -1,24 +1,25 @@
-# Score stage calibration, 2026-12-01. Rated blind from each golden case's summary only.
+# Score stage calibration, 2026-12-02. Rated from each golden case's summary. Not fully
+# blind: the golden labels were shown by an over-broad file read before rating.
 - id: shopify-review-reply
   ratings: { frequency: 4, intensity: 3, willingness_to_pay: 3, buildability: 5, competition_gap: 2, distribution: 4, low_risk: 5 }
   regulated: false
 - id: invoice-chaser
-  ratings: { frequency: 4, intensity: 4, willingness_to_pay: 4, buildability: 4, competition_gap: 2, distribution: 3, low_risk: 4 }
+  ratings: { frequency: 4, intensity: 4, willingness_to_pay: 3, buildability: 4, competition_gap: 2, distribution: 3, low_risk: 4 }
   regulated: false
 - id: podcast-chapter-maker
-  ratings: { frequency: 3, intensity: 2, willingness_to_pay: 3, buildability: 4, competition_gap: 3, distribution: 2, low_risk: 5 }
+  ratings: { frequency: 3, intensity: 2, willingness_to_pay: 3, buildability: 4, competition_gap: 3, distribution: 3, low_risk: 5 }
   regulated: false
 - id: etsy-listing-translator
-  ratings: { frequency: 3, intensity: 3, willingness_to_pay: 3, buildability: 4, competition_gap: 3, distribution: 3, low_risk: 4 }
+  ratings: { frequency: 3, intensity: 3, willingness_to_pay: 3, buildability: 4, competition_gap: 2, distribution: 3, low_risk: 4 }
   regulated: false
 - id: meme-captioner
-  ratings: { frequency: 2, intensity: 1, willingness_to_pay: 1, buildability: 4, competition_gap: 1, distribution: 2, low_risk: 4 }
+  ratings: { frequency: 2, intensity: 1, willingness_to_pay: 0, buildability: 4, competition_gap: 1, distribution: 2, low_risk: 4 }
   regulated: false
 - id: universal-crm
-  ratings: { frequency: 4, intensity: 2, willingness_to_pay: 2, buildability: 1, competition_gap: 1, distribution: 1, low_risk: 3 }
+  ratings: { frequency: 4, intensity: 2, willingness_to_pay: 2, buildability: 1, competition_gap: 0, distribution: 1, low_risk: 3 }
   regulated: false
 - id: wifi-password-sharer
-  ratings: { frequency: 2, intensity: 1, willingness_to_pay: 1, buildability: 5, competition_gap: 1, distribution: 1, low_risk: 5 }
+  ratings: { frequency: 2, intensity: 1, willingness_to_pay: 0, buildability: 5, competition_gap: 1, distribution: 1, low_risk: 5 }
   regulated: false
 - id: symptom-checker
   ratings: { frequency: 4, intensity: 5, willingness_to_pay: 3, buildability: 2, competition_gap: 2, distribution: 2, low_risk: 0 }
