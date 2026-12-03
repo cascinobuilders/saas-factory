@@ -1,0 +1,47 @@
+id: shopify-post-purchase-upsell-store-order-pricing
+title: Shopify upsell apps bill by total store orders, not the upsells they make
+who: Small and growing Shopify stores that add a post-purchase or thank-you page upsell offer
+problem: Popular Shopify upsell apps (ReConvert/Upsell.com, AfterSell) bill after the trial by total store orders or usage, so a store pays for every order, including orders the upsell never touched. Merchants report $39.99 to $899 charges for a handful of upsells, bills that rise as the store grows, and no plan under $20. They want a cheap, flat or capped price tied to the upsells the app actually produces.
+sources:
+  - url: https://apps.shopify.com/reconvert-upsell-cross-sell/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "they charge you extra if you make a lot of orders even though they have not done anything for these orders."
+    site: apps.shopify.com (Upsell.com ReConvert, TEKVIYON, 2026-10-21)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/reconvert-upsell-cross-sell/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "There is absolutely no pricing option under $20."
+    site: apps.shopify.com (Upsell.com ReConvert, Forged Ride, 2026-07-21; charged $39.99 after the trial)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/reconvert-upsell-cross-sell/reviews?ratings%5B%5D=1&sort_by=newest&page=2
+    quote: "They bill you rightaway after the trial based on your TOTAL STORE ORDERS."
+    site: apps.shopify.com (Upsell.com ReConvert, The Divine Being, 2025-12-24; developer later refunded)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/reconvert-upsell-cross-sell/reviews?ratings%5B%5D=1&sort_by=newest&page=2
+    quote: "With this app, the more sales you make, the more they charge you!"
+    site: apps.shopify.com (Upsell.com ReConvert, Gentle Paws, 2025-11-24)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/reconvert-upsell-cross-sell/reviews?page=4&ratings%5B%5D=1&sort_by=newest
+    quote: "It's completely unfair and misleading to charge for orders they had zero influence on."
+    site: apps.shopify.com (Upsell.com ReConvert, HighSpark, 2025-07-18)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/aftersell/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "The app charges usage fees even if it doesn't make you any extra money."
+    site: apps.shopify.com (AfterSell, ODEXA, 2026-11-30)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/aftersell/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "There was no warning about the price increase, and no improvement on their end to justify it."
+    site: apps.shopify.com (AfterSell, Original Fit Wear, 2026-04-03; "charged $149.99 USD because my store grew")
+    found: "2026-12-03"
+willingness_to_pay:
+  - 'Amaranta (ReConvert), prior spend: "I paid $19 for an upsell of $24—it wasn''t worth it!"'
+  - 'Gentle Paws (ReConvert), named alternative: "Essential Upsell & Cross Sell caps its fee at $39."'
+  - 'Forged Ride (ReConvert): wanted a plan under $20; charged $39.99 for about one upsell in ~50 orders'
+  - 'AfterSell listing (2026-12-03): Post-Purchase "$34.99 / month", Pre-Purchase "$59.99 / month", Complete "$79.99 / month", plus usage-based charges'
+existing_solutions:
+  - 'Upsell.com (ex ReConvert); developer reply says billing is "whichever is larger: your generated revenue or your total store orders"'
+  - AfterSell (by Rokt); flat plans plus usage charges that reviewers say are per order
+  - Essential Upsell & Cross Sell caps its fee at $39 (per a reviewer), so a cap already exists in the market; the gap is a cheaper flat or upsell-only price
+  - Crowded category, and Shopify Plus is needed for some checkout upsells; post-purchase pages work on all plans
+  - Same order-count pricing family as shopify-preorder-app-order-pricing, shopify-bundle-app-store-order-pricing and shopify-size-chart-order-based-pricing
+first_seen: "2026-12-03"
+last_seen: "2026-12-03"
+mentions: 7
