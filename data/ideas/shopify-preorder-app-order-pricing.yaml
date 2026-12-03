@@ -1,0 +1,30 @@
+id: shopify-preorder-app-order-pricing
+painpoint: shopify-preorder-app-order-pricing
+pitch: A Shopify pre-order app for stores that take an occasional presale, at
+  one small flat monthly price that ignores total store orders.
+price_usd_month: 7
+ratings:
+  frequency: 4
+  intensity: 4
+  willingness_to_pay: 4
+  buildability: 3
+  competition_gap: 2
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Five dated reviews from 2025-12 to 2026-08 across three pre-order
+    apps, all on the same order-count pricing complaint.
+  intensity: One store paid $720 in a year for 4 small pre-orders and another got
+    a surprise $259.99 charge.
+  willingness_to_pay: One reviewer says they don't mind paying $39.95 a month, and
+    listings sell $7.49 to $29.99 tiers, so a flat small price has anchors.
+  buildability: Pre-order buttons via selling plans and inventory policy are a
+    moderate build; partial payments add more work.
+  competition_gap: Many pre-order apps exist (PreProduct, Notify and others); the
+    gap is only a flat price not tied to store orders.
+  distribution: Shopify App Store search puts us next to the apps merchants are leaving.
+  low_risk: Takes orders for unshipped stock and touches payment timing, but
+    nothing regulated.
+status: proposed
+regulated: false
+score: 73

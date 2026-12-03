@@ -1,0 +1,29 @@
+id: shopify-bundle-app-store-order-pricing
+painpoint: shopify-bundle-app-store-order-pricing
+pitch: A Shopify bundle and kit app for small stores, priced flat by month and
+  never by how many total orders the store gets.
+price_usd_month: 7
+ratings:
+  frequency: 3
+  intensity: 3
+  willingness_to_pay: 4
+  buildability: 3
+  competition_gap: 1
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Five dated reviews from 2025-12 to 2026-10 on two apps, but only the
+    Simple Bundles reviews are about order-count pricing.
+  intensity: About $2.40 per bundle and "the free version is a lie" is real
+    annoyance, but no store reports a broken shop or a big bill.
+  willingness_to_pay: One store accepts $14 a month for about 10 bundles, and the
+    listing charges $24 to $39, so a lower flat price has a stated anchor.
+  buildability: Bundles need cart transforms or inventory sync across component
+    products, which is more than a display-only block.
+  competition_gap: Shopify's own free Bundles app covers fixed bundles and many
+    bundle apps exist; the only gap is pricing.
+  distribution: Shopify App Store search puts us next to the apps merchants are leaving.
+  low_risk: Touches cart and inventory, so bugs cost sales, but nothing regulated.
+status: proposed
+regulated: false
+score: 64
