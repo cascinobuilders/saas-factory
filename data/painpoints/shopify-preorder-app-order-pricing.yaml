@@ -1,0 +1,39 @@
+id: shopify-preorder-app-order-pricing
+title: Shopify pre-order apps bill by total store orders, so a few pre-orders cost a lot
+who: Small Shopify stores that take an occasional pre-order or presale (toys, accessories, pet goods, apparel drops)
+problem: Shopify pre-order apps price their plans by total monthly Shopify orders or app-assisted orders, with free plans that end after a small one-time order cap. A store that takes only a few pre-orders is pushed onto a paid tier by its overall sales, including orders from marketplace integrations, and merchants report surprise charges and legacy plans billed above the listed price. One store says it paid $720 in a year for 4 small pre-orders.
+sources:
+  - url: https://apps.shopify.com/kaktus-preorder/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "In all, in 2025, they charged me $720 for 4 small pre-orders."
+    site: apps.shopify.com (PreOrder App+Partial Payment K, Puppington, 2025-12-01)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/kaktus-preorder/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "They will charge you based on store volume that has nothing to do with them,"
+    site: apps.shopify.com (PreOrder App+Partial Payment K, Puppington, 2025-12-01; same review)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/kaktus-preorder/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Suddenly got charged $259.99 with ZERO warning!"
+    site: apps.shopify.com (PreOrder App+Partial Payment K, KylinAustralia, 2026-08-14; developer says the subscription was not cancelled in time)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/timesact-discount-pre-order/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Once you hit those 30 orders, the free plan is gone forever and you are forced into a paid subscription."
+    site: apps.shopify.com (Preorder Now Presale Timesact, DigitalAvenue, 2026-04-01)
+    found: "2026-12-03"
+  - url: https://apps.shopify.com/pre-order/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "We discovered that we’ve been overcharged for more than two years."
+    site: apps.shopify.com (Amai PreOrder Manager + Notify, 2026-04/05; developer disputes the overcharge)
+    found: "2026-12-03"
+willingness_to_pay:
+  - 'Puppington, prior spend: "was charged $115 when only a single $25 order came via their app" (a loss quote, total $720 in 2025)'
+  - 'Amai reviewer, accepted spend: "We don''t mind paying $39.95 on a monthly basis."'
+  - 'Kaktus listing (2026-12-03): Growth "$9.99 / month" "Up to 9 total Shopify orders per month"; Growth 2 "$14.99 / month" up to 40; Growth 3 "$29.99 / month" up to 150'
+  - 'Timesact listing (2026-12-03): Free "20 app-assisted orders per mo"; PRO "$7.49 / month" 125 orders, "$0.2 per order above limit"; SCALE "$27 / month"; UNLIMITED "$57 / month"'
+existing_solutions:
+  - PreOrder App+Partial Payment K (Kaktus); tiers count total Shopify orders, not pre-orders
+  - Preorder Now Presale Timesact; app-assisted order caps with per-order overage; developer and listing disagree on the free-plan size
+  - Amai PreOrder Manager is no longer listed on the App Store
+  - Crowded category (PreProduct, Notify! Back in Stock|PreOrder, many others), so the gap is a flat, cheap price not tied to store orders, not a new feature
+  - Same order-count pricing theme as shopify-bundle-app-store-order-pricing and shopify-size-chart-order-based-pricing
+first_seen: "2026-12-03"
+last_seen: "2026-12-03"
+mentions: 5
