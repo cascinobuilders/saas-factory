@@ -1,0 +1,30 @@
+id: shopify-product-options-free-plan-bait
+painpoint: shopify-product-options-free-plan-bait
+pitch: A Shopify product options app with an honest, usable free tier and one
+  small flat paid plan that never auto-upgrades a store.
+price_usd_month: 5
+ratings:
+  frequency: 4
+  intensity: 3
+  willingness_to_pay: 3
+  buildability: 3
+  competition_gap: 1
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Seven dated reviews from 2025-11 to 2026-08 across four options apps
+    on free-plan bait, forced upgrades and rising fees.
+  intensity: A free store moved to a paid plan without consent and "ridiculous
+    high monthly fees" are real anger, but no one reports a large bill.
+  willingness_to_pay: One store paid EUR 14.99 a month and listings sell $5.99 to
+    $19.99 entry plans, so people pay, but no one names a lower price they want.
+  buildability: Option fields with add-on prices need a theme block plus a cart
+    transform or hidden add-on products, a moderate build.
+  competition_gap: Very crowded (Globo has 5,000+ reviews), entry prices are
+    already low, and native variants cover simple cases; the gap is trust only.
+  distribution: Shopify App Store search puts us next to the apps merchants are leaving.
+  low_risk: Touches product pages and cart prices, so bugs cost sales, but nothing
+    regulated.
+status: proposed
+regulated: false
+score: 63
