@@ -1,0 +1,44 @@
+id: shopify-product-options-free-plan-bait
+title: Shopify product options apps lure stores with free plans, then hike or force paid plans
+who: Small Shopify stores selling customizable or personalized products that need extra product options (text fields, swatches, add-on prices)
+problem: Product options apps advertise a free plan, but the free plan cannot add option prices or is capped at a few products, some apps move free stores onto paid plans without consent, and prices have climbed (with extra charges for Shopify Plus stores). Small sellers feel baited and say the monthly fees are now too high for what the app does.
+sources:
+  - url: https://apps.shopify.com/product-options-pro/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Poor poor customer service and poor app that is now extremely expensive too!!"
+    site: apps.shopify.com (Globo Product Options, Aimee Ford, 2026-06-08)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/product-options-pro/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "They don't care about the people that are paying their ridiculous high monthly fees."
+    site: apps.shopify.com (Globo Product Options, Cherry Embroidery, 2026-05-24)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/product-options-pro/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "I really hate apps that show you one price and then charge you more when you log in because you are a Plus customer."
+    site: apps.shopify.com (Globo Product Options, JCS Wildlife, 2026-04-09)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/product-options-4/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Totally ridiculous to secretly switching our free plan to the paid plan without our permission"
+    site: apps.shopify.com (EasyFlow Product Options, 1 KAINUO HEALTHCARE, 2026-08-18; developer says refunds were processed)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/product-options-4/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "The free plan is available only to attract users."
+    site: apps.shopify.com (EasyFlow Product Options, FIORA LONDON, 2026-01-08)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/variant-option-product-options/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Free plan is useless. No way to add pricing"
+    site: apps.shopify.com (Variant Option Product Options, FIORA LONDON, 2026-01-08)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/advanced-product-options/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Paying €14.99/month for an app that actively hurts your conversion rate is unacceptable."
+    site: apps.shopify.com (Mageworx APO Product Options, Capilli Extensions, 2025-11-15)
+    found: "2026-12-04"
+willingness_to_pay:
+  - 'Capilli Extensions (APO), prior spend: "Paying €14.99/month" for a product options app'
+  - 'Listings (2026-12-04): Globo Premium $9.9/mo and Advanced $19.9/mo after a 3-month promo; EasyFlow $5.99 (100 products) to $89.99/mo; Variant Option free for 1 product, $9.99 to $19.99/mo; APO $14.99 to $79.99/mo'
+existing_solutions:
+  - Globo Product Options (5,000+ reviews), EasyFlow, Variant Option, Mageworx APO, SC Product Options, and many more; very crowded category
+  - Entry prices are already low ($5.99 to $14.99/mo), so the gap is trust (an honest free plan, no surprise upgrades) rather than a much lower price
+  - Shopify's native variants (now up to 2,048 per product) cover simple cases for free
+  - Related to shopify-customer-file-upload-pricing (same custom-product sellers)
+first_seen: "2026-12-04"
+last_seen: "2026-12-04"
+mentions: 7

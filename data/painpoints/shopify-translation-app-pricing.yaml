@@ -1,0 +1,31 @@
+id: shopify-translation-app-pricing
+title: Shopify translation apps get expensive fast for small multilingual stores
+who: Small Shopify stores that sell into a second or third language market
+problem: Translation apps price by translated words, languages or product count, so a small store that adds a language or grows its catalog is pushed into $32 to $87/month (or higher) plans. Merchants say pricing "grows exponentially", plans have "skyrocketed", and features they need sit on top tiers.
+sources:
+  - url: https://apps.shopify.com/weglot/reviews?page=1&ratings%5B%5D=1
+    quote: "Their pricing model is thought to grow exponentially."
+    site: apps.shopify.com (Weglot, Japanese Taste DEV, 2026-04-16; also "Too expensive compared to other similar apps.")
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/weglot/reviews?page=1&ratings%5B%5D=1
+    quote: "And for $32, is a rip off."
+    site: apps.shopify.com (Weglot, SIXSENSE Couples, 2025-07-10)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/weglot/reviews?ratings%5B%5D=2&page=1
+    quote: "To enable that, you need to be on the Advanced plan, which I think costs around €300"
+    site: apps.shopify.com (Weglot, KIARA FLOW, 2026-06-17)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/langshop/reviews?page=5
+    quote: "Unfortunately, there have been no major updates, and the pricing plans have skyrocketed."
+    site: apps.shopify.com (LangShop, GYMMARKT, edited 2025-11-30)
+    found: "2026-12-04"
+willingness_to_pay:
+  - 'SIXSENSE Couples (Weglot): balked at $32/month (Weglot Business plan)'
+  - 'Listings (2026-12-04): Weglot Free 2,000 words / 1 language, Starter $17 (10k words), Business $32 (50k words, 3 languages), Pro $87 (200k words); LangShop Free 50 products, Basic $10 (250 products), Standard $40, Advanced $75'
+existing_solutions:
+  - Shopify's own free Translate & Adapt app covers basic translation, which caps the gap
+  - Weglot, LangShop, Transcy, Langwill and other crowded paid options; LangShop advertises unlimited words with product-count tiers
+  - Evidence is thinner than other clusters (4 sources, no stated price someone would pay)
+first_seen: "2026-12-04"
+last_seen: "2026-12-04"
+mentions: 4
