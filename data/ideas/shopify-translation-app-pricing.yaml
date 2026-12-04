@@ -1,0 +1,28 @@
+id: shopify-translation-app-pricing
+painpoint: shopify-translation-app-pricing
+pitch: A Shopify translation app for small catalogs with a flat monthly price
+  that does not climb with word counts or languages.
+price_usd_month: 9
+ratings:
+  frequency: 2
+  intensity: 2
+  willingness_to_pay: 2
+  buildability: 2
+  competition_gap: 1
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Only four reviews across two apps (Weglot, LangShop), 2025-07 to 2026-06.
+  intensity: Complaints are "rip off" and "skyrocketed" pricing, annoyance rather
+    than a broken store or a surprise bill.
+  willingness_to_pay: The only signal is a store balking at $32 a month; no one
+    states a price they would pay.
+  buildability: Machine translation carries per-word API costs that undercut a
+    flat price, plus storefront language switching and SEO handling.
+  competition_gap: Shopify's own free Translate & Adapt covers basics and many
+    paid apps exist, including LangShop with unlimited words.
+  distribution: Shopify App Store search puts us next to the apps merchants are leaving.
+  low_risk: Wrong translations embarrass a store but nothing regulated.
+status: archived
+regulated: false
+score: 44

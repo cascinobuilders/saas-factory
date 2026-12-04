@@ -1,0 +1,31 @@
+id: shopify-post-purchase-upsell-store-order-pricing
+painpoint: shopify-post-purchase-upsell-store-order-pricing
+pitch: A simple Shopify post-purchase upsell for small stores, at one low flat
+  monthly price that never counts total store orders.
+price_usd_month: 9
+ratings:
+  frequency: 4
+  intensity: 4
+  willingness_to_pay: 4
+  buildability: 3
+  competition_gap: 2
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Seven dated reviews from 2025-07 to 2026-11 across two upsell apps,
+    all about billing by total store orders or usage.
+  intensity: Stores report a $149.99 charge "because my store grew" and $39.99 for
+    about one upsell in ~50 orders, with no warning.
+  willingness_to_pay: One store paid $19 for an upsell and wanted a plan under
+    $20, and a rival caps its fee at $39, so a small flat price has clear
+    anchors.
+  buildability: A post-purchase checkout extension with one offer is a moderate
+    build; Shopify review of post-purchase extensions adds some friction.
+  competition_gap: Crowded category and a $39 capped option already exists; the
+    gap is only a cheaper flat price not tied to store orders.
+  distribution: Shopify App Store search puts us next to the apps merchants are leaving.
+  low_risk: Touches checkout and an extra charge to the buyer, so bugs cost sales,
+    but nothing regulated.
+status: proposed
+regulated: false
+score: 73
