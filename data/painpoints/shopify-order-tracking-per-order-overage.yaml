@@ -1,0 +1,43 @@
+id: shopify-order-tracking-per-order-overage
+title: Shopify order tracking apps bill per order and surprise small stores with overage charges
+who: Small Shopify stores that want a branded tracking page and shipping notifications
+problem: Popular Shopify order tracking apps (CWILL/Parcel Panel, AfterShip, Track123) price by orders or shipments per month and add per-order overage once a quota is passed. Small stores report surprise bills (a $9 plan billed $46 in one month, $479 on a card, nearly $8,000 in usage fees), paying $60 for under 100 orders, and useful features locked behind $119-$239 tiers. A tracking page does the same work for every order, so they want a cheap flat price with no usage surprises.
+sources:
+  - url: https://apps.shopify.com/parcelpanel/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "As a small business, $60 to export less than 100 files is ridiculous."
+    site: apps.shopify.com (CWILL Order Tracking, formerly Parcel Panel, TLGS, 2026-03-08)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/parcelpanel/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "This app ended up charging me nearly $8,000 in usage fees."
+    site: apps.shopify.com (CWILL Order Tracking, Micro Nutrients, 2025-07-04; title "Hidden Fees That Cost Me $8,000 Without Warning")
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/parcelpanel/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "very unclear, no customizaitons possible and very expensive at scale."
+    site: apps.shopify.com (CWILL Order Tracking, Camille Jardine, 2026-10-05)
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/aftership/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "once you go over your plan's quota each extra order costs over 12p."
+    site: apps.shopify.com (AfterShip Order Tracking, Pretty Little Home, 2026-09-09; opens "Be careful how this app charges.")
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/aftership/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "For a new or small store, the entry plan is $11/month, but most customisation is locked behind the premium tier."
+    site: apps.shopify.com (AfterShip Order Tracking, GlamCircle, edited 2025-07-11; "real flexibility only available on the $239/month plan")
+    found: "2026-12-04"
+  - url: https://apps.shopify.com/track123/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "L'abonnement est à 9 dollars par mois, mais je me suis vu facturer 46 dollars sur un seul mois sans qu'on me prévienne."
+    site: apps.shopify.com (Track123 Order Tracking, Maison Mossen, 2025-09-04; "The plan is $9 a month, but I was billed $46 in one month without warning")
+    found: "2026-12-04"
+willingness_to_pay:
+  - 'TLGS (CWILL): balked at "$60 to export less than 100 files"; a small store wants well under that'
+  - 'Maison Mossen (Track123): chose a "9 dollars par mois" plan; the complaint is the $46 overage, not the base price'
+  - 'GlamCircle (AfterShip): paid the "$11/month" entry plan but wanted customisation without the "$239/month plan"'
+  - 'Isabel Boutique (CWILL, 2026-11-12): on the most expensive plan, "I was charged $479.00 on my credit card"'
+  - 'TrackingMore listing (2026-12-04): Free 50 shipments, Basic "$9 / month" for 200 orders, Pro "$55 / month" for 2,000, "$0.05 per extra order"'
+existing_solutions:
+  - Shopify's own order status page and the free Shop app already show tracking, which caps what a paid app can charge
+  - Crowded category with low entry prices (TrackingMore $9, AfterShip $11, Track123 $9), so the gap is flat pricing with no overage and no feature gating, not a lower sticker price
+  - Many low-star reviews are about support, wrong tracking data or billing after uninstall, not pricing
+  - Same order-count pricing family as shopify-post-purchase-upsell-store-order-pricing, shopify-preorder-app-order-pricing and shopify-size-chart-order-based-pricing
+first_seen: "2026-12-04"
+last_seen: "2026-12-04"
+mentions: 6
