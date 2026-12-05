@@ -1,0 +1,38 @@
+id: shopify-subscription-app-tier-lock
+title: Small Shopify subscription sellers pay high tiers, revenue fees or add-on charges for basic subscription features
+who: Small Shopify stores selling a handful of subscription products (coffee, tea, pet food, supplements, ramen kits)
+problem: Popular Shopify subscription apps (Recharge, Appstle, Seal) gate basic merchant tools behind higher tiers or paid add-ons, or take a cut of subscription revenue on top of a monthly fee. Small sellers report fees over 10% of recurring revenue, needing a business tier just to cancel fraudulent orders, a $200 charge for webhook integration, and an $89/year tier for a rule they expected free. They want a flat, cheap subscription app with no revenue share.
+sources:
+  - url: https://apps.shopify.com/subscription-payments/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "Their fees amount to over 10% of our recurring revenue, and that is on top of the merchant fees we pay."
+    site: apps.shopify.com (Recharge Subscriptions, 8 Billion Trees, 2026-03-07)
+    found: "2026-12-05"
+  - url: https://apps.shopify.com/subscription-payments/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "We opted to pay for the pro subscription vs the much cheaper $99 one on that basis, so we could get help with installation."
+    site: apps.shopify.com (Recharge Subscriptions, Matsudai Ramen, 2025-12-01)
+    found: "2026-12-05"
+  - url: https://apps.shopify.com/subscriptions-by-appstle/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "I must upgrade to business to cancel some fraudulent orders."
+    site: apps.shopify.com (Appstle Subscriptions, DAKAO, 2026-09-21)
+    found: "2026-12-05"
+  - url: https://apps.shopify.com/subscriptions-by-appstle/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "they charge $200 for webhook intergration, avoid at all cost,"
+    site: apps.shopify.com (Appstle Subscriptions, Florida Shroom King, 2026-07-08; continues "all other programs include this with the basic paid plans for FREE")
+    found: "2026-12-05"
+  - url: https://apps.shopify.com/seal-subscriptions/reviews?ratings%5B%5D=1&ratings%5B%5D=2&sort_by=newest
+    quote: "The only way was to try and upgrade to a legend tier which was $89 a year."
+    site: apps.shopify.com (Seal Subscriptions, The Fernery, 2026-05-29; developer reply disputes it, saying the free plan allows per-product rules)
+    found: "2026-12-05"
+willingness_to_pay:
+  - 'Matsudai Ramen (Recharge): paid above "the much cheaper $99 one" to get installation help'
+  - 'The Fernery (Seal): weighed "a legend tier which was $89 a year" for one feature'
+  - 'Florida Shroom King (Appstle): expects webhooks "with the basic paid plans for FREE", not a $200 add-on'
+  - 'Recharge listing (2026-12-05): Starter "$149 / month" plus "1.50% + 20¢ per transaction"; Scale "$499 / month"'
+existing_solutions:
+  - Shopify's own Subscriptions app is "Free" (935 reviews, 3.8 stars), which caps the price; its recent 1-star reviews mostly show no text, so its gaps are unclear
+  - Crowded category (Recharge, Appstle, Seal, Loop, Skio, Joy) with cheap entry tiers already; the gap is flat pricing with no revenue share and no add-on fees, not a lower sticker price
+  - Most low-star reviews across these apps are about support, billing after uninstall and payment bugs, not pricing; evidence is 5 quotes from 3 apps, so treat frequency as moderate
+  - Handles recurring card charges through Shopify's subscription APIs (Shopify holds payment data), so buildability is lower than a display-only app
+first_seen: "2026-12-05"
+last_seen: "2026-12-05"
+mentions: 5
