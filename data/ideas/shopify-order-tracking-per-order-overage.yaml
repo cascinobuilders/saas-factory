@@ -1,0 +1,33 @@
+id: shopify-order-tracking-per-order-overage
+painpoint: shopify-order-tracking-per-order-overage
+pitch: A branded Shopify order tracking page and shipping emails for small
+  stores, at one flat monthly price with no order quota and no overage.
+price_usd_month: 9
+ratings:
+  frequency: 4
+  intensity: 4
+  willingness_to_pay: 3
+  buildability: 3
+  competition_gap: 1
+  distribution: 4
+  low_risk: 4
+rationale:
+  frequency: Six dated reviews from 2025-07 to 2026-10 across three tracking apps
+    (CWILL, AfterShip, Track123), all about per-order quotas, overage or tier
+    gating.
+  intensity: Surprise bills hurt ($9 plan billed $46, $479 on a card, nearly
+    $8,000 in usage fees), with no warning before the charge.
+  willingness_to_pay: Stores already pay $9-11 entry plans and object to overage,
+    not the base price; but Shopify's free order status page and Shop app cap
+    the upside, and one store balked at $60.
+  buildability: The tracking page and emails are simple, but live tracking data
+    needs a carrier aggregation API that is usually billed per shipment, which
+    strains a flat price.
+  competition_gap: Very crowded with $9 entry plans (TrackingMore, Track123) and a
+    free Shopify default; the only gap is flat pricing with no overage.
+  distribution: Shopify App Store search puts us next to the apps merchants are leaving.
+  low_risk: Display and notification only, no payments or regulated data; wrong
+    tracking data is the main support risk.
+status: proposed
+regulated: false
+score: 66

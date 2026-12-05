@@ -1,4 +1,4 @@
-# Score stage calibration, 2026-12-04. Rated blind from each golden case's summary line only
+# Score stage calibration, 2026-12-05. Rated blind from each golden case's summary line only
 # (read via grep of id/summary); golden labels were not viewed.
 - id: shopify-review-reply
   ratings: { frequency: 4, intensity: 2, willingness_to_pay: 3, buildability: 5, competition_gap: 2, distribution: 4, low_risk: 5 }

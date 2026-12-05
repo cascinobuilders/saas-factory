@@ -1,0 +1,33 @@
+id: shopify-subscription-app-tier-lock
+painpoint: shopify-subscription-app-tier-lock
+pitch: A simple Shopify subscription app for stores with a handful of
+  subscription products, at one flat monthly price with no revenue share and no
+  paid add-ons.
+price_usd_month: 19
+ratings:
+  frequency: 3
+  intensity: 3
+  willingness_to_pay: 3
+  buildability: 2
+  competition_gap: 1
+  distribution: 4
+  low_risk: 3
+rationale:
+  frequency: Five quotes from three apps (Recharge, Appstle, Seal) in 2025-12 to
+    2026-09; most low-star reviews in these apps are about support and bugs, not
+    price.
+  intensity: Revenue fees "over 10% of our recurring revenue" and a business tier
+    needed just to cancel fraud orders are real pain, but other quotes are
+    one-feature gripes.
+  willingness_to_pay: Stores paid above a $99 plan and weighed an $89/year tier,
+    but Shopify's own Subscriptions app is free, which caps a flat price.
+  buildability: Recurring billing, dunning, customer portal and Shopify
+    subscription APIs make this a large build for a micro-SaaS.
+  competition_gap: Crowded (Recharge, Appstle, Seal, Loop, Skio, Joy) plus a free
+    Shopify app; the gap is only no revenue share and no add-on fees.
+  distribution: Shopify App Store search puts us next to the apps merchants are leaving.
+  low_risk: Handles recurring charges, so billing bugs cost merchants money and
+    trust; Shopify holds the payment data, nothing regulated.
+status: archived
+regulated: false
+score: 55
