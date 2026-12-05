@@ -1,0 +1,34 @@
+id: wordpress-image-optimizer-free-quota
+title: WordPress image optimization plugins advertise free use but cap it at a tiny monthly quota or paywall
+who: Small WordPress site owners (blogs, small business and small WooCommerce sites) who want images compressed and converted to WebP/AVIF
+problem: Popular image optimization plugins (Imagify, Smush) are listed as free on wordpress.org, but the free tier is a 20 MB monthly quota (Imagify) or puts the useful features behind Pro and an account (Smush). Users call them paid plugins in disguise, and a paid Imagify user reports quota billing that did not work and was told to upgrade. They want image compression that runs without a tiny monthly cap or a subscription.
+sources:
+  - url: https://wordpress.org/support/topic/essentially-its-a-paid-plugin/
+    quote: "It’s a 100% commercial product masquerading as free."
+    site: wordpress.org (Imagify 1-star review, inkffgmail, 2026-03-28; support reply says the free plan is "a usage-based limit")
+    found: "2026-12-05"
+  - url: https://wordpress.org/support/topic/this-is-100-paid/
+    quote: "Please write what is essentially paid."
+    site: wordpress.org (Imagify 1-star review, wishlight, 2025-12-11; support reply says "Free plans get 20 MB each month")
+    found: "2026-12-05"
+  - url: https://wordpress.org/support/topic/only-20mb-a-month-thats-beyond-frustrating/
+    quote: "it only lets you compress 20MB for free each month!"
+    site: wordpress.org (Imagify 1-star review, picklypickle, 2025-04-07)
+    found: "2026-12-05"
+  - url: https://wordpress.org/support/topic/their-growth-plan-is-broken/
+    quote: "Instead of fixing it they told me to just upgrade plans lol."
+    site: wordpress.org (Imagify 1-star review, reedus33, 2026-06-11; paid Growth plan user, overquota billing did not trigger; support reply added quota)
+    found: "2026-12-05"
+  - url: https://wordpress.org/support/topic/paywalled-2/
+    quote: "Most helpful features are hidden behind a paywall."
+    site: wordpress.org (Smush 1-star review, S3nd41, 2025-11-06; WPMU DEV reply says free features are unchanged and the new account connection limits API abuse)
+    found: "2026-12-05"
+willingness_to_pay: []
+existing_solutions:
+  - Many free local optimizers exist (EWWW Image Optimizer local mode, Converter for Media, WebP Express) and hosts/CDNs (Cloudflare Polish, Jetpack) often compress images, so the competition gap is small
+  - Evidence is 5 reviewers across 2 plugins (4 Imagify, 1 Smush) and no stated price anyone would pay; plugin support disputes the "paid in disguise" framing
+  - TinyPNG and ShortPixel low-star reviews are mostly 2021-2024 or about bugs, so the quota complaint is not spreading
+  - Server-side compression costs us CPU per image, so a flat price must cap volume, which recreates the quota users dislike
+first_seen: "2026-12-05"
+last_seen: "2026-12-05"
+mentions: 5
