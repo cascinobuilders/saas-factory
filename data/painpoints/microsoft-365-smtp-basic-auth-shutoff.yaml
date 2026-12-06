@@ -1,0 +1,50 @@
+id: microsoft-365-smtp-basic-auth-shutoff
+title: Microsoft 365 is switching off basic SMTP sign-in, breaking scan-to-email and website mail for small offices
+who: Small offices and site owners on Microsoft 365 whose copiers, printers, WordPress sites or old apps send email with a username and password
+problem: Microsoft will disable basic-auth SMTP AUTH by default for existing Exchange Online tenants at the end of December 2026 (final removal to be announced for the second half of 2027), so only OAuth sign-in will work. Many office printers and copiers (older Ricoh, Canon imageCLASS) have no OAuth option, and the popular WordPress SMTP plugins (WP Mail SMTP, Easy WP SMTP, Post SMTP) put their Microsoft 365 OAuth mailer behind a $60-$100/year paid tier. Small offices face broken scan-to-email and silent website mail failures, with workarounds (HVE accounts, direct send, connector relays, app passwords) that a non-IT owner struggles to set up.
+sources:
+  - url: https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835
+    quote: "Most printers still don't have OAuth with Client credentials."
+    site: techcommunity.microsoft.com (comment by VictorKilo7, 2026-09-27, on the Exchange team's updated SMTP AUTH deprecation timeline)
+    found: "2026-12-06"
+  - url: https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835
+    quote: "lots of tickets asking why people cannot send emails from their scanners and legacy devices"
+    site: techcommunity.microsoft.com (comment by technonath, 2026-10-26, predicting holiday-break fallout)
+    found: "2026-12-06"
+  - url: https://techcommunity.microsoft.com/discussions/communityquestions/need-help-with-scan-to-email-function-on-printer/4559300
+    quote: "The device is an older Ricoh MP C2011 and does not have an OAuth 2.0 SMTP option in its Web Image Monitor,"
+    site: techcommunity.microsoft.com (barooder, 2026-09-23; Exchange Online returns 535 for the copier's SMTP AUTH)
+    found: "2026-12-06"
+  - url: https://techcommunity.microsoft.com/discussions/exchange_general/microsoft-delays-retirement-of-basic-authentication-for-smtp-auth/4490414
+    quote: "It's really awkward to hear the MFD vendors brush off the need to modernize their scan to email code..."
+    site: techcommunity.microsoft.com (Chad_C, 2026-02-02)
+    found: "2026-12-06"
+  - url: https://community.usa.canon.com/t5/Office-Printers/imageCLASS-MF644Cdw-Set-up-Scan-To-Email-using-M365-OAUTH/m-p/570759
+    quote: "ImageClass doesn't support Microsoft Oauth/Modern Authentication."
+    site: community.usa.canon.com (reply relaying Canon support, 2025-10-09)
+    found: "2026-12-06"
+  - url: https://wordpress.org/support/topic/100-a-year-to-integrate-with-365/
+    quote: "It’s not worth $100 a year for them to have done a little extra coding to make 365 work."
+    site: wordpress.org (WP Mail SMTP 1-star review, jkejke, 2026-05-15)
+    found: "2026-12-06"
+  - url: https://wordpress.org/support/topic/no-disclosure-of-extra-cost-for-365/
+    quote: "It’s free unless you have 365."
+    site: wordpress.org (Post SMTP 1-star review, jkejke, 2026-05-15; same reviewer as the WP Mail SMTP review)
+    found: "2026-12-06"
+  - url: https://wordpress.org/support/topic/wordpress-smtp-monopoly-youll-probably-pay-for-office-365/
+    quote: "Both require you to pay extra for Office 365."
+    site: wordpress.org (Easy WP SMTP 1-star review, BestRanger, 2026-03-03; "both" = Easy WP SMTP and WP Mail SMTP, same owner)
+    found: "2026-12-06"
+willingness_to_pay:
+  - 'jkejke (Post SMTP): "You charge $60 a year for Post SMTP to integrate with Microsoft 365." Balked at $60-$100/year; wants it far cheaper'
+  - 'Ekaterina Cuff (Microsoft Q&A, 2026-03-09): "I have recently bought a new MFD which has scan to email which I need to use every day for my business." Daily business need, no price stated'
+  - 'EMR88 (techcommunity, 2026-08-11): printer status emails are "important"; fixed with a Microsoft HVE account after a forum tip'
+existing_solutions:
+  - Microsoft's own workarounds (High Volume Email accounts, direct send, connector-based SMTP relay, re-enabling SMTP AUTH per tenant until the final removal) are free but confusing for non-IT owners
+  - SMTP relay services (SMTP2GO, Brevo, SendGrid, DuoCircle) have free or cheap tiers and market directly at this deadline
+  - FluentSMTP is a free WordPress plugin with a Microsoft 365 OAuth mailer, which caps what a WordPress-only tool can charge; WP Mail SMTP support also points users to free mailers
+  - Printer vendors may ship OAuth firmware for newer models; older devices will not get it
+  - Deadline-driven pain; urgency peaks around January 2027 and fades once offices migrate, so Score should weigh shelf life
+first_seen: "2026-12-06"
+last_seen: "2026-12-06"
+mentions: 8
