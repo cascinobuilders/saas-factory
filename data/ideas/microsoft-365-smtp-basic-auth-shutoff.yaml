@@ -1,0 +1,39 @@
+id: microsoft-365-smtp-basic-auth-shutoff
+painpoint: microsoft-365-smtp-basic-auth-shutoff
+pitch: A hosted SMTP bridge that old copiers and apps sign in to with a simple
+  password, which then sends mail through the office's own Microsoft 365 mailbox
+  using OAuth, so scan-to-email keeps working after Microsoft's basic-auth
+  shutoff.
+price_usd_month: 5
+ratings:
+  frequency: 4
+  intensity: 4
+  willingness_to_pay: 2
+  buildability: 3
+  competition_gap: 2
+  distribution: 2
+  low_risk: 2
+rationale:
+  frequency: Eight dated sources across four sites (Microsoft Tech Community,
+    Canon community, wordpress.org) from 2025-10 to 2026-10, and the deadline
+    hits every small 365 tenant with a password-based device.
+  intensity: Scan-to-email is a daily business function ("I need to use every day
+    for my business") and website mail fails silently.
+  willingness_to_pay: The only priced quotes balk at $60-$100/year for the
+    WordPress OAuth mailer; the daily-need quote states no price.
+  buildability: Needs an always-on inbound SMTP listener plus Microsoft Graph
+    OAuth per tenant; not a Cloudflare Workers fit, so it needs a small server
+    and careful token handling.
+  competition_gap: Free Microsoft workarounds (HVE, direct send, connector relay),
+    free SMTP relay tiers (SMTP2GO, Brevo) and free FluentSMTP for WordPress
+    already cover most cases; the gap is only setup simplicity for non-IT
+    owners.
+  distribution: No marketplace to list in; reach depends on deadline SEO competing
+    with relay vendors already marketing at it, and urgency fades after early
+    2027.
+  low_risk: An open-ish mail relay invites spam abuse and deliverability trouble,
+    holds OAuth tokens to customer mailboxes, and passes customer email content
+    through our server; shelf life is limited by the deadline.
+status: archived
+regulated: false
+score: 57
