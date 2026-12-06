@@ -1,5 +1,5 @@
-# Score stage calibration, 2026-12-05. Rated blind from each golden case's summary line only
-# (read via grep of id/summary); golden labels were not viewed.
+# Score stage calibration, 2026-12-06. Rated blind from each golden case's summary line only
+# (read via grep of summary); golden labels were not viewed.
 - id: shopify-review-reply
   ratings: { frequency: 4, intensity: 2, willingness_to_pay: 3, buildability: 5, competition_gap: 2, distribution: 4, low_risk: 5 }
   regulated: false
@@ -7,7 +7,7 @@
   ratings: { frequency: 4, intensity: 4, willingness_to_pay: 4, buildability: 4, competition_gap: 2, distribution: 3, low_risk: 4 }
   regulated: false
 - id: podcast-chapter-maker
-  ratings: { frequency: 3, intensity: 2, willingness_to_pay: 3, buildability: 4, competition_gap: 2, distribution: 3, low_risk: 5 }
+  ratings: { frequency: 3, intensity: 2, willingness_to_pay: 2, buildability: 4, competition_gap: 2, distribution: 3, low_risk: 5 }
   regulated: false
 - id: etsy-listing-translator
   ratings: { frequency: 3, intensity: 3, willingness_to_pay: 3, buildability: 4, competition_gap: 2, distribution: 3, low_risk: 4 }

@@ -1,0 +1,31 @@
+id: wordpress-image-optimizer-free-quota
+painpoint: wordpress-image-optimizer-free-quota
+pitch: A WordPress image compression and WebP/AVIF plugin with no monthly quota,
+  sold as a small flat yearly license.
+price_usd_month: 3
+ratings:
+  frequency: 2
+  intensity: 2
+  willingness_to_pay: 1
+  buildability: 3
+  competition_gap: 1
+  distribution: 3
+  low_risk: 4
+rationale:
+  frequency: Five reviewers across two plugins (four Imagify, one Smush), 2025-04
+    to 2026-06; TinyPNG and ShortPixel complaints are older, so it is not
+    spreading.
+  intensity: Annoyance at "free" labeling and a 20 MB cap, but no lost money or
+    broken site beyond one quota billing bug.
+  willingness_to_pay: No stated price anyone would pay; the complaints are about wanting it free.
+  buildability: A local-compression plugin is doable, but server-side compression
+    costs CPU per image, so a flat price must cap volume again.
+  competition_gap: Free local optimizers (EWWW local mode, Converter for Media,
+    WebP Express) and host/CDN compression already fill the gap.
+  distribution: The wordpress.org plugin directory gives search reach, though it
+    is crowded in this category.
+  low_risk: Image processing only, no personal or regulated data; broken images
+    are the main support risk.
+status: archived
+regulated: false
+score: 40
